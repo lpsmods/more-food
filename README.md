@@ -7,20 +7,19 @@
 
 Adds in 200+ new foods to Minecraft.
 
+## Contributing
+
+This repository has multiple branches for each platform this Minecraft mod supports.
+
+- [`java`](https://github.com/lpsmods/more-food/tree/1.21)
+- [`bedrock`](https://github.com/lpsmods/more-food/tree/bedrock)
+
 ## Mod Data
 
-| Key       | Value       |
-| --------- |-------------|
-| namespace | `morefood`  |
-| slug      | `more-food` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-- Fabric
-- Forge
-- NeoForge
+| Key       | Value           |
+| --------- | --------------- |
+| namespace | `lpsm_morefood` |
+| slug      | `more-food`     |
 
 ## LINKS
 
