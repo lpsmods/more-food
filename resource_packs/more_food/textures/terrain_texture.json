@@ -146,9 +146,7 @@
       "textures": ["textures/lpsm/morefood/blocks/logs/stripped_apple_log_top"]
     },
     "lpsm_morefood:stripped_avocado_log_top": {
-      "textures": [
-        "textures/lpsm/morefood/blocks/logs/stripped_avocado_log_top"
-      ]
+      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_avocado_log_top"]
     },
     "lpsm_morefood:stripped_banana_log_top": {
       "textures": ["textures/lpsm/morefood/blocks/logs/stripped_banana_log_top"]
@@ -1030,9 +1028,7 @@
       "textures": ["textures/lpsm/morefood/blocks/dried_kelp_bushel"]
     },
     "lpsm_morefood:enchanted_golden_apple_bushel": {
-      "textures": [
-        "textures/lpsm/morefood/blocks/enchanted_golden_apple_bushel"
-      ]
+      "textures": ["textures/lpsm/morefood/blocks/enchanted_golden_apple_bushel"]
     },
     "lpsm_morefood:glow_berries_bushel": {
       "textures": ["textures/lpsm/morefood/blocks/glow_berries_bushel"]

@@ -9,8 +9,6 @@
     "files.associations": {
       "*.json": "jsonc",
     },
-    "cSpell.words": [
-      "scoville"
-    ],
+    "cSpell.words": ["scoville"],
   },
 }

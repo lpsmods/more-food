@@ -21,6 +21,7 @@ import path from "path";
 // Setup env variables
 setupEnvironment(path.resolve(__dirname, ".env"));
 const projectName = getOrThrowFromProcess("PROJECT_NAME");
+const projectVersion = getOrThrowFromProcess("PROJECT_VERSION");
 
 const bundleTaskOptions: BundleTaskParameters = {
   entryPoint: path.join(__dirname, "./scripts/main.ts"),
@@ -39,7 +40,7 @@ const copyTaskOptions: CopyTaskParameters = {
 
 const mcaddonTaskOptions: ZipTaskParameters = {
   ...copyTaskOptions,
-  outputFile: `./dist/packages/${projectName}.mcaddon`,
+  outputFile: `./dist/packages/${projectName}-${projectVersion}.mcaddon`,
 };
 
 // Lint
@@ -63,11 +64,7 @@ task("package", series("clean-collateral", "copyArtifacts"));
 task(
   "local-deploy",
   watchTask(
-    [
-      "scripts/**/*.ts",
-      "behavior_packs/**/*.{json,lang,png}",
-      "resource_packs/**/*.{json,lang,png}",
-    ],
+    ["scripts/**/*.ts", "behavior_packs/**/*.{json,lang,png}", "resource_packs/**/*.{json,lang,png}"],
     series("clean-local", "build", "package"),
   ),
 );

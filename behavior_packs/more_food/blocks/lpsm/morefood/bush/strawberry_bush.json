@@ -46,15 +46,12 @@
         }
       },
       "minecraft:tick": {
-        "interval_range": [0,0],
+        "interval_range": [0, 0],
         "looping": true
       },
       "lpsm_morefood:bush": {
         "growth_state": "lpsm_morefood:growth",
-        "loot_tables": [
-          "2,lpsm/morefood/harvest/strawberry_bush_2",
-          "3,lpsm/morefood/harvest/strawberry_bush_3"
-        ]
+        "loot_tables": ["2,lpsm/morefood/harvest/strawberry_bush_2", "3,lpsm/morefood/harvest/strawberry_bush_3"]
       },
       "lpsm_morefood:crop": {
         "growth_state": "lpsm_morefood:growth",

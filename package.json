@@ -3,6 +3,7 @@
   "private": true,
   "devDependencies": {
     "@minecraft/core-build-tasks": "5.5.0",
+    "@types/pako": "^2.0.4",
     "@typescript-eslint/eslint-plugin": "8.49.0",
     "eslint-plugin-minecraft-linting": "2.0.10",
     "prettier": "3.7.4",

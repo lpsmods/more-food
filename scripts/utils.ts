@@ -16,10 +16,10 @@ export class AdvancedFoodUtils {
     const volumeOz = (entity.getDynamicProperty(makeId("volume_oz")) as number) ?? 0;
     const hoursSinceFirstDrink = (entity.getDynamicProperty(makeId("last_drink_time")) as number) ?? 0;
     const gender = (entity.getDynamicProperty(makeId("gender")) as Gender) ?? "male";
-    const bodyWeightLb = gender === Gender.Male ? 180 : (gender === Gender.Female ? 160 : 165 ); // other
+    const bodyWeightLb = gender === Gender.Male ? 180 : gender === Gender.Female ? 160 : 165; // other
     const abv = proof / 2 / 100;
     const alcoholOz = volumeOz * abv;
-    const r = gender === Gender.Male ? 0.73 : (gender === Gender.Female ? 0.66 : 0.695);
+    const r = gender === Gender.Male ? 0.73 : gender === Gender.Female ? 0.66 : 0.695;
     const bac = (alcoholOz * 5.14) / (bodyWeightLb * r) - 0.015 * hoursSinceFirstDrink;
     return Math.max(0, Number(bac.toFixed(4)));
   }

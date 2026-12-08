@@ -26,8 +26,6 @@ export class MREComponent implements ItemCustomComponent {
   onUse(event: ItemComponentUseEvent, args: CustomComponentParameters): void {
     const options = create(args.params, this.struct) as MREOptions;
     const e = event.source.getComponent("equippable");
-    e &&
-      (e.setEquipment(EquipmentSlot.Mainhand),
-      event.source.runCommand("loot give @s loot " + options.table));
+    e && (e.setEquipment(EquipmentSlot.Mainhand), event.source.runCommand("loot give @s loot " + options.table));
   }
 }

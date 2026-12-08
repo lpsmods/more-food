@@ -1,8 +1,4 @@
-import {
-  CustomComponentParameters,
-  ItemComponentConsumeEvent,
-  ItemCustomComponent,
-} from "@minecraft/server";
+import { CustomComponentParameters, ItemComponentConsumeEvent, ItemCustomComponent } from "@minecraft/server";
 import { create, object, Struct } from "superstruct";
 import { makeId } from "../utils";
 
@@ -16,10 +12,7 @@ export class MintyComponent implements ItemCustomComponent {
     // this.onConsume = this.onConsume.bind(this);
   }
 
-  onConsume(
-    event: ItemComponentConsumeEvent,
-    args: CustomComponentParameters,
-  ): void {
+  onConsume(event: ItemComponentConsumeEvent, args: CustomComponentParameters): void {
     const options = create(args.params, this.struct) as MintyOptions;
     console.warn(event);
   }

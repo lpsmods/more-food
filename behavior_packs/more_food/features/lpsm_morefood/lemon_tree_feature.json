@@ -62,10 +62,6 @@
       "minecraft:cherry_leaves",
       "minecraft:pale_oak_leaves"
     ],
-    "may_grow_through": [
-      "minecraft:dirt",
-      "minecraft:grass",
-      "minecraft:coarse_dirt"
-    ]
+    "may_grow_through": ["minecraft:dirt", "minecraft:grass", "minecraft:coarse_dirt"]
   }
 }

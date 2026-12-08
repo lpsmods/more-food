@@ -22,7 +22,7 @@
         "seconds_to_destroy": 0.5
       },
       "minecraft:tick": {
-        "interval_range": [0,0],
+        "interval_range": [0, 0],
         "looping": true
       },
       "minecraft:selection_box": {

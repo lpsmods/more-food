@@ -21,11 +21,7 @@ export const CANDLES = [
 ];
 
 // TODO: Does this exist in @lpsmods/mc-utils?
-export function replaceStack(
-  player: Player,
-  slot: EquipmentSlot,
-  resultStack: ItemStack,
-): void {
+export function replaceStack(player: Player, slot: EquipmentSlot, resultStack: ItemStack): void {
   const inv = player.getComponent("inventory");
   const equ = player.getComponent("equippable");
   if (!equ || !inv) return;

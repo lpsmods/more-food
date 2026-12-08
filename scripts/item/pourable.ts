@@ -54,10 +54,7 @@ export class PourableComponent implements ItemCustomComponent {
     if (offhand.amount === 1) {
       return equ.setEquipment(EquipmentSlot.Offhand);
     }
-    equ.setEquipment(
-      EquipmentSlot.Offhand,
-      new ItemStack(emptyItem, offhand.amount - 1),
-    );
+    equ.setEquipment(EquipmentSlot.Offhand, new ItemStack(emptyItem, offhand.amount - 1));
     dur.damage += 1;
     equ.setEquipment(EquipmentSlot.Mainhand, event.itemStack);
     return true;

@@ -1,0 +1,67 @@
+name: Build and Release Add-on
+
+on:
+  release:
+    types: [created]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Build mcaddon files
+        run: npm run mcaddon
+
+      - name: Find mcpack and mcaddon files
+        id: files
+        run: |
+          files=$(find . \( -name "*.mcpack" -o -name "*.mcaddon" \))
+          echo "files<<EOF" >> $GITHUB_OUTPUT
+          echo "$files" >> $GITHUB_OUTPUT
+          echo "EOF" >> $GITHUB_OUTPUT
+
+      - name: Upload release assets
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ steps.files.outputs.files }}
+
+      - name: Read add-on and game versions
+        id: package
+        run: |
+          node --env-file=.env <<'NODE'
+          const { appendFileSync } = require('node:fs');
+          const { PROJECT_VERSION, MINECRAFT_VERSION, GITHUB_OUTPUT } = process.env;
+
+          if (!PROJECT_VERSION || !MINECRAFT_VERSION) {
+            console.error('PROJECT_VERSION and MINECRAFT_VERSION must both be set.');
+            process.exit(1);
+          }
+
+          appendFileSync(GITHUB_OUTPUT, `version=${PROJECT_VERSION}\nMINECRAFT_VERSION=${MINECRAFT_VERSION}\n`);
+          NODE
+
+      - name: "Upload to CurseForge"
+        uses: itsmeow/curseforge-upload@v3
+        with:
+          file_path: "dist/packages/more_food-${{ steps.package.outputs.version }}.mcaddon"
+          game_endpoint: "minecraft-bedrock"
+          game_versions: "Minecraft ${{ steps.package.outputs.MINECRAFT_VERSION }}"
+          display_name: "Lot's More Food ${{ steps.package.outputs.version }}"
+          project_id: "350382"
+          token: "${{ secrets.CURSEFORGE_API_TOKEN }}"

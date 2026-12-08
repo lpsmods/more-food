@@ -1,7 +1,9 @@
 {
   "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
     "target": "es2022",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
     "module": "ES2022",
     "declaration": false,
     "noLib": false,
@@ -18,7 +20,6 @@
     "noImplicitUseStrict": false,
     "outDir": "lib",
     "rootDir": ".",
-    "baseUrl": "behavior_packs/",
     "listFiles": false,
     "noEmitHelpers": true,
     "skipLibCheck": true,
