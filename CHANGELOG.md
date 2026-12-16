@@ -2,13 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.0.0] (1.21.81) - unreleased
+## [2.0.0] - 0000-00-00
 
-> NOTE: This update is NOT backwards compatible and will break old installations.
-
-### General
+### Changed
 
 - Now uses Assets+ v2.0.0
 - Add-on now meets all Cooperative Add-On Requirements (CADDONIREQ)
@@ -23,13 +21,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Renamed pale to pail.
 - Crops are now compatible with the Essentials Add-On.
 
-### Fixes
+### Fixed
 
 - #93 Unknown Block
 
-## [1.7.0-rc2] () - 8/21/2024
+## [1.7.0-rc2] - 2024-08-21
 
-### General
+### Changed
 
 - Updated for 1.21.21
 - Legacy blocks and items have been removed.
@@ -38,19 +36,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Blocks and items now use custom components.
 - Merged Halloween items and removed subpacks.
 - Wooden Spile changes:
-  - Will send a message when you don't place it on a tree
+- Will send a message when you don't place it on a tree
 - Bottled beer, cider, red wine and white wine now use durability to show how many uses are left.
 
-## [1.7.0-rc1] (1.6.8) - 1/29/2024
+## [1.7.0-rc1] - 2024-01-29
 
-If no issues arise this will be 1.7.0
-
-### General
+### Changed
 
 - Updated for Assets+ 1.6.0
 - Reverted shroomlight and warped wart block changes from previous previews.
 
-### Fixes
+### Fixed
 
 - #89 Sweet Corn Plants Unknown Blocks
 - Poison berries now use the bush placing and breaking sounds
@@ -70,25 +66,12 @@ If no issues arise this will be 1.7.0
 - Changed knife recipes to match the new textures. Uses one stick instead of 2 black concrete.
 - You can now craft stone knifes using blackstone and cobbled deepslate
 
-## [1.7.0-pre7] (1.6.7) - 12/22/2023
+## [1.7.0-pre7] - 2023-12-22
 
-Hello, Hope you all have a great Christmas and New Year! This is the last preview for 1.7.0 which will be released in early 2024 🎆🎆🎆.
+### Changed
 
-### General
-
-- Added more textures by SuperSonic
-  - Noodles
-  - Oat Seeds
-  - Oatmeal
-  - Oatmeal Cookie
-  - Olive Sapling
-  - Onigiri
-- Renamed more item ID's
-  - corn -> sweet_corn
-  - cut_sweet_fries -> sweet_french_fries
-  - corn_flour -> corn_starch
-  - milk_carton -> milk_bottle
-  - cream_carton -> cream_bottle
+- Added more textures by SuperSonic; Noodles, Oat Seeds, Oatmeal, Oatmeal Cookie, Olive Sapling, Onigiri
+- Renamed more item ID's; corn -> sweet_corn, cut_sweet_fries -> sweet_french_fries, corn_flour -> corn_starch, milk_carton -> milk_bottle, cream_carton -> cream_bottle
 - Added Pancake recipe
 - Beverage recipes now only accept Water bottles instead of all potions.
 - Jam and Glowberry Jam is no longer eatable and can't be stacked
@@ -100,9 +83,6 @@ Hello, Hope you all have a great Christmas and New Year! This is the last previe
 
 ### Recipes
 
-Tweaked recipes: See Wiki for new recipes
-
-- Waffle
 - Jelly Sandwich
 - Glowberry Jelly Sandwich
 - Pasta
@@ -164,13 +144,9 @@ Tweaked recipes: See Wiki for new recipes
 - Yeast
 - Soda
 
-## [1.7.0-pre6] (1.6.6) - 10/31/2023
+## [1.7.0-pre6] - 2023-10-31
 
-### Before Updating
-
-- Make sure to create a backup of your world before updating. This update renames some block and item IDs that could be lost.
-
-### General
+### Changed
 
 - Updated for 1.20.40
 - Add unlock data to recipes.
@@ -198,17 +174,9 @@ Tweaked recipes: See Wiki for new recipes
 
 - Sub Wrapper
 
-## [1.7.0-pre5] (1.6.5) - 7-21-2023
+## [1.7.0-pre5] - 2023-07-21
 
-### Known Issues
-
-The following are issues with Minecraft that cannot be fixed.
-
-- Diamond knives cannot be placed inside the smithing table to upgrade to netherite.
-- The wooden tree tap has shading issues.
-- To fill a cauldron using a maple sap bucket you will need to SNEAK + CLICK on the empty cauldron.
-
-### General
+### Changed
 
 - Updated for 1.20.21
 - MRE is no longer stackable
@@ -239,7 +207,9 @@ The following are issues with Minecraft that cannot be fixed.
 - Cherries
 - Cake with Cherry
 
-## [1.7.0-pre4] (1.6.4) - 4-11-2023
+## [1.7.0-pre4] - 2023-04-11
+
+### Changed
 
 - Updated for 1.19.73
 - Requires Experimental Molang
@@ -262,47 +232,24 @@ The following are issues with Minecraft that cannot be fixed.
 - The Macchiato recipe now matches the wiki
 - Added eating animation for some items
 
-### Changes
+### Changed
 
 - The wooden tree tap will now only increase its sap level when it is on a 2-log-high tree
-- Adjusted after consumed item to better match the texture.
-  - Hoglin Meat -> Bone
-  - Cooked Hoglin Meat -> Bone
-  - Onion Rings -> none
-  - Orange & Strawberry Jelly -> none
-  - Pasta -> Bowl
-  - Peppermint Extract -> Glass Bottle
-  - Popcorn Bucket -> Bucket
-  - Syrup -> Glass Bottle
-  - Ramen Noodles -> Large Bowl
-  - Spaghetti -> none
-  - Spaghetti w/ Meatballs -> none
-  - Spinach Fettuccine -> none
-  - Sweet Mashed Potatoes -> none
-  - Tomato Puree -> none
-  - Sweet Potato Wedges Pot -> Flower Pot
-  - Potato Wedges Pot -> Flower Pot
+- Adjusted after consumed item to better match the texture.; Hoglin Meat -> Bone, Cooked Hoglin Meat -> Bone, Onion Rings -> none, Orange & Strawberry Jelly -> none, Pasta -> Bowl, Peppermint Extract -> Glass Bottle, Popcorn Bucket -> Bucket, Syrup -> Glass Bottle, Ramen Noodles -> Large Bowl, Spaghetti -> none, Spaghetti w/ Meatballs -> none, Spinach Fettuccine -> none, Sweet Mashed Potatoes -> none, Tomato Puree -> none, Sweet Potato Wedges Pot -> Flower Pot, Potato Wedges Pot -> Flower Pot
 
 ### Removed
 
 - Empty Wedges Pot (uses Flower Pot)
 - Empty Popcorn Bucket (uses Bucket)
 
-## [1.7.0-pre3] (1.6.3) - 5-17-2022
+## [1.7.0-pre3] - 2022-05-17
 
-Lot's More Food 1.7.0 for 1.18.3 is just around the corner! This update introduces a handful of new items, blocks, structures, recipes, and more for the final few changes before this update is finally released.
-
-- More new textures from SuperSonic.
-
-### **Requirements**
+### Requirements
 
 - Assets Plus RP
-- Experiments
-  - Holiday Creator Features
-  - Molang Features
-  - Custom Biomes (for custom world generation)
+- Experiments; Holiday Creator Features, Molang Features, Custom Biomes (for custom world generation)
 
-### General
+### Changed
 
 - Updated for 1.18.30
 - Removed Soy Milk
@@ -359,62 +306,56 @@ Lot's More Food 1.7.0 for 1.18.3 is just around the corner! This update introduc
 
 ### New Recipes
 
-- Milk Bucket from Soybeans
-- Gelatin
-- Mashed Potatoes
-- Sweet Mashed Potatoes
-- Maple Muffin
-- Maple Syrup Bucket
-- Meal Ready To Eat
-- Oatmeal
-- Oatmeal Cookie
-- Onion Rings
-- Pancake Mix
-- Peanut Butter Jelly Sandwich
-- Pork Sausage Burger
-- Pound Cake
-- Pretzel Nuggets
-- Pretzel Sticks
-- Pulled Beef Burger
-- Spaghetti With Meatballs
-- Spinach Fettuccine
-- Sugar Cookie
-- Sweet Potato Fries
-- Trail Mix
-- Tortilla With Cheese
-- Tortilla With Jalapeno Cheese
-- Tortilla Chips
-- Peppermint Ring
-- Pretzel
-- Glass from Glass Shard
-- Glass Shard from Jar
-- Glass Shard from Wine Glass
-- Glass Shard from Beer Glass
-- Glass Shard from Bottle
-- Glass Shard from Empty Icecrush Glass
-- Glass Shard from Empty Tumbler Glass
-- Paper from Pulp
-- Iron Nugget from Empty Soda Can
-- Pulp from Hot Beverage Cup
-- Pulp from Sub Wrapper
-- Pulp from Fry Wrapper
-- Pulp from Beverage Cup
-- Pulp from Carton
-- Garlic from Garlic Bulb
+- Milk Bucket from Soybeans:
+- Gelatin:
+- Mashed Potatoes:
+- Sweet Mashed Potatoes:
+- Maple Muffin:
+- Maple Syrup Bucket:
+- Meal Ready To Eat:
+- Oatmeal:
+- Oatmeal Cookie:
+- Onion Rings:
+- Pancake Mix:
+- Peanut Butter Jelly Sandwich:
+- Pork Sausage Burger:
+- Pound Cake:
+- Pretzel Nuggets:
+- Pretzel Sticks:
+- Pulled Beef Burger:
+- Spaghetti With Meatballs:
+- Spinach Fettuccine:
+- Sugar Cookie:
+- Sweet Potato Fries:
+- Trail Mix:
+- Tortilla With Cheese:
+- Tortilla With Jalapeno Cheese:
+- Tortilla Chips:
+- Peppermint Ring:
+- Pretzel:
+- Glass from Glass Shard:
+- Glass Shard from Jar:
+- Glass Shard from Wine Glass:
+- Glass Shard from Beer Glass:
+- Glass Shard from Bottle:
+- Glass Shard from Empty Icecrush Glass:
+- Glass Shard from Empty Tumbler Glass:
+- Paper from Pulp:
+- Iron Nugget from Empty Soda Can:
+- Pulp from Hot Beverage Cup:
+- Pulp from Sub Wrapper:
+- Pulp from Fry Wrapper:
+- Pulp from Beverage Cup:
+- Pulp from Carton:
+- Garlic from Garlic Bulb:
 
 ### Known Issues
 
 - Tree Tap has a funky-looking texture
 
-### Note
+## [1.7.0-pre2] - 2022-02-10
 
-This preview version introduces a world generation that is subject to change. It is recommended to create a backup of your world before adding this add-on to your world.
-
----
-
-## [1.7.0-pre2] (1.6.2) - 2-10-2022
-
-### General
+### Changed
 
 - Updated for 1.18.10
 - Removed emerald knife
@@ -422,7 +363,7 @@ This preview version introduces a world generation that is subject to change. It
 - cornflour is not eatable.
 - You can now use the smithing table to upgrade your diamond knife to a netherite knife.
 
-### Fixes
+### Fixed
 
 - Crop and tree tap blocks use the updated texture and have no model.
 - Certain items have the same textures. [#35](https://github.com/legopitstop/Lots-More-Food-Mods/issues/35)
@@ -432,11 +373,9 @@ This preview version introduces a world generation that is subject to change. It
 - Crops pop off farmland in some cases. This is an issue that is not fixable through add-ons. (Mojang will have to fix it.)
 - Tree taps behave and look weird.
 
----
+## [1.7.0-pre1] - 2021-05-17
 
-## [1.7.0-pre1] (1.6.1) - 5-17-2021
-
-### General
+### Changed
 
 - min Minecraft version ( 1.17.30 )
 - Blocks will now show up in the creative inventory.
@@ -449,22 +388,7 @@ This preview version introduces a world generation that is subject to change. It
 - All plants will now emit growth particles and use the bonemeal sound when bonemeal
 - Bushes can now be bonemeal to stage 3 (last stage) without harvesting, You must not be holding bonemeal to harvest.
 
-### New Stuff
-
-#### 1.17 only
-
-- breadsticks with glowberry jam
-- crackers with glowberry jam
-- cut bread with glowberry jam
-- glowberry ice crush
-- glowberry pie
-- glowberry smoothie
-- glowberry soda
-- glowberry jam
-- glowberry juice
-- glowberry jelly sandwich
-
-#### Plants
+### New Plants
 
 - avocado tree
 - blueberry bush
@@ -477,7 +401,7 @@ This preview version introduces a world generation that is subject to change. It
 - soybeans, crop
 - spinach, crop
 
-#### Items
+### New Items
 
 - applesauce
 - baked sweet potato
@@ -590,13 +514,12 @@ This preview version introduces a world generation that is subject to change. It
 - tuna sandwich
 - vanilla pudding
 - wooden tree tap
-  - Used to gather tree sap. Place on any log.
+- Used to gather tree sap. Place on any log.
 - meal ready-to-eat (MRE)
-  - when you click on the MRE it will give you one meal, check wiki for more.
+- when you click on the MRE it will give you one meal, check wiki for more.
 
-#### Blocks
+### New Blocks
 
-- Tree tap
 - Sack of almond
 - Sack of avocado
 - Sack of banana
@@ -667,8 +590,6 @@ This preview version introduces a world generation that is subject to change. It
 - Added jam recipe.
 - Added shroomlight slices to shroomlight recipe.
 
-### Fixes
+### Fixed
 
 - fixed spamming of invalid var "varable.worldx" in console.
-
-If you find any bugs with this update or any future updates please properly fill out a bug report. [Github Bug Tracker](https://github.com/legopitstop/Lots-More-Food-Mods/issues)

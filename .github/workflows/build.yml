@@ -9,6 +9,7 @@ permissions:
 
 jobs:
   build:
+    if: ${{ github.event.release.target_commitish == 'bedrock' }}
     runs-on: ubuntu-latest
 
     steps:
