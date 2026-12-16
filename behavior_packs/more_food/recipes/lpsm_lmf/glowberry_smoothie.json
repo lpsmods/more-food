@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:glowberry_smoothie"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:smoothie",
+    "pattern": ["###", " P "],
+    "key": {
+      "#": {
+        "item": "minecraft:glow_berries"
+      },
+      "P": {
+        "item": "lpsm_lmf:smoothie_cup"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:glowberry_smoothie"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:glow_berries"
+      },
+      {
+        "item": "lpsm_lmf:smoothie_cup"
+      }
+    ]
+  }
+}

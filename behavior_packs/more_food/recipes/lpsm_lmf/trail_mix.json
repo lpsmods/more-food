@@ -1,0 +1,40 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_lmf:trail_mix"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "item": "lpsm_lmf:smoked_almonds"
+      },
+      {
+        "item": "lpsm_lmf:roasted_peanut"
+      },
+      {
+        "item": "lpsm_lmf:crasins"
+      },
+      {
+        "item": "lpsm_lmf:raisens"
+      }
+    ],
+    "result": {
+      "item": "lpsm_lmf:trail_mix"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:smoked_almonds"
+      },
+      {
+        "item": "lpsm_lmf:roasted_peanut"
+      },
+      {
+        "item": "lpsm_lmf:crasins"
+      },
+      {
+        "item": "lpsm_lmf:raisens"
+      }
+    ]
+  }
+}

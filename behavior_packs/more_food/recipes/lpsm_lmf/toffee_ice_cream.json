@@ -1,0 +1,47 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:toffee_ice_cream"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:ice_cream",
+    "pattern": ["C#I", " V "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:toffee"
+      },
+      "C": {
+        "item": "lpsm_lmf:cream_bottle"
+      },
+      "I": {
+        "item": "minecraft:ice"
+      },
+      "V": {
+        "item": "lpsm_lmf:ice_cream_cone"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:toffee_ice_cream"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:toffee"
+      },
+      {
+        "item": "lpsm_lmf:cream_bottle"
+      },
+      {
+        "item": "minecraft:ice"
+      },
+      {
+        "item": "lpsm_lmf:ice_cream_cone"
+      }
+    ]
+  }
+}

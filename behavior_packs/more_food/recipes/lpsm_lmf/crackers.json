@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:crackers"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["DDF"],
+    "key": {
+      "D": {
+        "item": "lpsm_lmf:dough"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:crackers",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:dough"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      }
+    ]
+  }
+}

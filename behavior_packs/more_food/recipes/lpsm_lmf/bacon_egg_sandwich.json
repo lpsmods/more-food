@@ -1,0 +1,41 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:bacon_egg_sandwich"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#P", "XY", " P"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:butter"
+      },
+      "P": {
+        "item": "lpsm_lmf:bread_slice"
+      },
+      "X": {
+        "item": "lpsm_lmf:cooked_bacon"
+      },
+      "Y": {
+        "item": "lpsm_lmf:fried_egg"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:bacon_egg_sandwich"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:bread_slice"
+      },
+      {
+        "item": "lpsm_lmf:cooked_bacon"
+      },
+      {
+        "item": "lpsm_lmf:fried_egg"
+      }
+    ]
+  }
+}

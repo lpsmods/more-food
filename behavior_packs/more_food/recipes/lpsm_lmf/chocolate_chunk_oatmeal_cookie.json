@@ -1,0 +1,60 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:chocolate_chunk_oatmeal_cookie"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["SEF", "VMO", " B "],
+    "key": {
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "E": {
+        "item": "minecraft:egg"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "V": {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_chocolate"
+      },
+      "O": {
+        "item": "lpsm_lmf:oats"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:chocolate_chunk_oatmeal_cookie",
+      "count": 4
+    },
+    "unlock": [
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      {
+        "item": "lpsm_lmf:milk_chocolate"
+      },
+      {
+        "item": "lpsm_lmf:oats"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      }
+    ]
+  }
+}

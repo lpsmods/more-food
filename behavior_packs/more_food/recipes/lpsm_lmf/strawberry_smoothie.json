@@ -1,0 +1,32 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:strawberry_smoothie"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:smoothie",
+    "pattern": ["###", " P "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:strawberry"
+      },
+      "P": {
+        "item": "lpsm_lmf:smoothie_cup"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:strawberry_smoothie"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:strawberry"
+      },
+      {
+        "item": "lpsm_lmf:smoothie_cup"
+      }
+    ]
+  }
+}

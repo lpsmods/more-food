@@ -1,0 +1,54 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:dough"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["# ", "PX", "YA"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:flour"
+      },
+      "P": {
+        "item": "lpsm_lmf:yeast"
+      },
+      "X": {
+        "item": "minecraft:sugar"
+      },
+      "Y": {
+        "item": "minecraft:potion",
+        "data": 0
+      },
+      "A": {
+        "item": "lpsm_lmf:salt"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:dough"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:yeast"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:potion",
+        "data": 0
+      },
+      {
+        "item": "lpsm_lmf:salt"
+      }
+    ]
+  }
+}

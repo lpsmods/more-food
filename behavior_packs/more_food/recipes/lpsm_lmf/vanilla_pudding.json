@@ -1,0 +1,61 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:vanilla_pudding"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["CMG", "SBI"],
+    "key": {
+      "C": {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      "G": {
+        "item": "lpsm_lmf:gelatin"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "I": {
+        "item": "minecraft:ice"
+      },
+      "B": {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:vanilla_pudding"
+      },
+      {
+        "item": "lpsm_lmf:bottle"
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      {
+        "item": "lpsm_lmf:gelatin"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:ice"
+      },
+      {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    ]
+  }
+}

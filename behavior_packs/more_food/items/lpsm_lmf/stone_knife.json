@@ -1,0 +1,57 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_lmf:stone_knife",
+      "menu_category": {
+        "category": "equipment",
+        "group": "lpsm_lmf:itemGroup.name.knife"
+      }
+    },
+    "components": {
+      "minecraft:icon": "lpsm_lmf:stone_knife",
+      "minecraft:tags": {
+        "tags": ["lpsm_lmf:knife", "lpsm_lmf:tool"]
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:can_destroy_in_creative": false,
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 5,
+      "minecraft:use_modifiers": {
+        "use_duration": 72000
+      },
+      "minecraft:durability": {
+        "max_durability": 131
+      },
+      "minecraft:enchantable": {
+        "value": 5,
+        "slot": "sword"
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          {
+            "block": "minecraft:web",
+            "speed": 15
+          },
+          {
+            "block": "minecraft:bamboo",
+            "speed": 10
+          }
+        ]
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["minecraft:stone"],
+            "repair_amount": 0.25
+          },
+          {
+            "items": ["lpsm_lmf:stone_knife"],
+            "repair_amount": 0.12
+          }
+        ]
+      }
+    }
+  }
+}

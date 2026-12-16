@@ -1,0 +1,68 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pancake_mix"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [" E ", "MVS", "FBU"],
+    "key": {
+      "E": {
+        "item": "minecraft:egg"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      "V": {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      "S": {
+        "item": "lpsm_lmf:salt"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      },
+      "U": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pancake_mix",
+        "count": 8
+      },
+      {
+        "item": "minecraft:glass_bottle"
+      },
+      {
+        "item": "lpsm_lmf:bottle"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      {
+        "item": "lpsm_lmf:salt"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "minecraft:sugar"
+      }
+    ]
+  }
+}

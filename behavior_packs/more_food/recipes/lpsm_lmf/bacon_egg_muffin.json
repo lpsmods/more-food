@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:bacon_egg_muffin"
+    },
+    "tags": ["crafting_table"],
+    "group": "morefood",
+    "pattern": ["#P", "  ", " A"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:english_muffin"
+      },
+      "P": {
+        "item": "lpsm_lmf:fried_egg"
+      },
+      "A": {
+        "item": "lpsm_lmf:cooked_bacon"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:bacon_egg_muffin"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:english_muffin"
+      },
+      {
+        "item": "lpsm_lmf:fried_egg"
+      },
+      {
+        "item": "lpsm_lmf:cooked_bacon"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:bottled_white_wine"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["AAA", "SBY", "GGG"],
+    "key": {
+      "A": {
+        "item": "minecraft:apple"
+      },
+      "G": {
+        "item": "lpsm_lmf:grape"
+      },
+      "B": {
+        "item": "lpsm_lmf:bottle"
+      },
+      "Y": {
+        "item": "lpsm_lmf:yeast"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:bottled_white_wine"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:apple"
+      },
+      {
+        "item": "lpsm_lmf:grape"
+      },
+      {
+        "item": "lpsm_lmf:bottle"
+      },
+      {
+        "item": "lpsm_lmf:yeast"
+      },
+      {
+        "item": "minecraft:sugar"
+      }
+    ]
+  }
+}

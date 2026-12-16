@@ -1,0 +1,35 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:glowberry_jelly_sandwich"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#p", " X", " P"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:butter"
+      },
+      "P": {
+        "item": "lpsm_lmf:bread_slice"
+      },
+      "X": {
+        "item": "lpsm_lmf:glowberry_jam"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:glowberry_jelly_sandwich"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:bread_slice"
+      },
+      {
+        "item": "lpsm_lmf:glowberry_jam"
+      }
+    ]
+  }
+}

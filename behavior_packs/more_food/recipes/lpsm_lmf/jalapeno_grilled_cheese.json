@@ -1,0 +1,35 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:jalapeno_grilled_cheese"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#P", " X", " P"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:butter"
+      },
+      "P": {
+        "item": "lpsm_lmf:toast"
+      },
+      "X": {
+        "item": "lpsm_lmf:jalapeno_cheese_wedge"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:jalapeno_grilled_cheese"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:toast"
+      },
+      {
+        "item": "lpsm_lmf:jalapeno_cheese_wedge"
+      }
+    ]
+  }
+}

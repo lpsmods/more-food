@@ -1,0 +1,94 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_lmf:chili",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:pulled_beef_burger",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:spaghetti",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "minecraft:cooked_chicken",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:mashed_potatoes",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:beef_stew",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:beef_ravioli",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_lmf:oatmeal_cookie",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "minecraft:cookie",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:milk_chocolate",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:dark_chocolate",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:white_chocolate",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_lmf:apple_sauce",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:sugar",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:popcorn_bucket"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["PPP", "PPP", " B "],
+    "key": {
+      "P": {
+        "item": "lpsm_lmf:popcorn"
+      },
+      "B": {
+        "item": "minecraft:bucket"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:popcorn_bucket"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:popcorn"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ]
+  }
+}

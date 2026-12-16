@@ -1,0 +1,47 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:chicken_submarine_sandwich"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#pZ", "XY "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:butter"
+      },
+      "P": {
+        "item": "lpsm_lmf:lettuce"
+      },
+      "X": {
+        "item": "minecraft:cooked_chicken"
+      },
+      "Y": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "Z": {
+        "item": "lpsm_lmf:submarine_sandwich_bun"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:chicken_submarine_sandwich"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:lettuce"
+      },
+      {
+        "item": "minecraft:cooked_chicken"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:submarine_sandwich_bun"
+      }
+    ]
+  }
+}

@@ -7,8 +7,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:almond_bushel",
-              "name": "lpsm_morefood:itemGroup.name.bushel"
+              "icon": "lpsm_lmf:almond_bushel",
+              "name": "lpsm_lmf:itemGroup.name.bushel"
             },
             "items": []
           }
@@ -19,8 +19,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:wooden_knife",
-              "name": "lpsm_morefood:itemGroup.name.knife"
+              "icon": "lpsm_lmf:wooden_knife",
+              "name": "lpsm_lmf:itemGroup.name.knife"
             },
             "items": []
           }
@@ -31,8 +31,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:wooden_spoon",
-              "name": "lpsm_morefood:itemGroup.name.spoon"
+              "icon": "lpsm_lmf:wooden_spoon",
+              "name": "lpsm_lmf:itemGroup.name.spoon"
             },
             "items": []
           }
@@ -43,8 +43,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:apple_shaved_ice",
-              "name": "lpsm_morefood:itemGroup.name.shaved_ice"
+              "icon": "lpsm_lmf:apple_shaved_ice",
+              "name": "lpsm_lmf:itemGroup.name.shaved_ice"
             },
             "items": []
           }
@@ -55,8 +55,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:apple_juice",
-              "name": "lpsm_morefood:itemGroup.name.juice"
+              "icon": "lpsm_lmf:apple_juice",
+              "name": "lpsm_lmf:itemGroup.name.juice"
             },
             "items": []
           }
@@ -67,8 +67,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:apple_pie",
-              "name": "lpsm_morefood:itemGroup.name.pie"
+              "icon": "lpsm_lmf:apple_pie",
+              "name": "lpsm_lmf:itemGroup.name.pie"
             },
             "items": []
           }
@@ -79,8 +79,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:banana_smoothie",
-              "name": "lpsm_morefood:itemGroup.name.smoothie"
+              "icon": "lpsm_lmf:banana_smoothie",
+              "name": "lpsm_lmf:itemGroup.name.smoothie"
             },
             "items": []
           }
@@ -91,8 +91,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:banana_milkshake",
-              "name": "lpsm_morefood:itemGroup.name.milkshake"
+              "icon": "lpsm_lmf:banana_milkshake",
+              "name": "lpsm_lmf:itemGroup.name.milkshake"
             },
             "items": []
           }
@@ -103,8 +103,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:vanilla_ice_cream",
-              "name": "lpsm_morefood:itemGroup.name.ice_cream"
+              "icon": "lpsm_lmf:vanilla_ice_cream",
+              "name": "lpsm_lmf:itemGroup.name.ice_cream"
             },
             "items": []
           }
@@ -115,8 +115,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:grape_soda",
-              "name": "lpsm_morefood:itemGroup.name.soda"
+              "icon": "lpsm_lmf:grape_soda",
+              "name": "lpsm_lmf:itemGroup.name.soda"
             },
             "items": []
           }
@@ -127,8 +127,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:white_candy",
-              "name": "lpsm_morefood:itemGroup.name.candy"
+              "icon": "lpsm_lmf:white_candy",
+              "name": "lpsm_lmf:itemGroup.name.candy"
             },
             "items": []
           }
@@ -139,8 +139,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:chocolate_doughnut",
-              "name": "lpsm_morefood:itemGroup.name.doughnut"
+              "icon": "lpsm_lmf:chocolate_doughnut",
+              "name": "lpsm_lmf:itemGroup.name.doughnut"
             },
             "items": []
           }
@@ -151,8 +151,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:chocolate_cake",
-              "name": "lpsm_morefood:itemGroup.name.cake"
+              "icon": "lpsm_lmf:chocolate_cake",
+              "name": "lpsm_lmf:itemGroup.name.cake"
             },
             "items": []
           }
@@ -163,8 +163,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:breadsticks",
-              "name": "lpsm_morefood:itemGroup.name.breadsticks"
+              "icon": "lpsm_lmf:breadsticks",
+              "name": "lpsm_lmf:itemGroup.name.breadsticks"
             },
             "items": []
           }
@@ -175,8 +175,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:crackers",
-              "name": "lpsm_morefood:itemGroup.name.crackers"
+              "icon": "lpsm_lmf:crackers",
+              "name": "lpsm_lmf:itemGroup.name.crackers"
             },
             "items": []
           }
@@ -187,8 +187,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:bread_slice",
-              "name": "lpsm_morefood:itemGroup.name.bread"
+              "icon": "lpsm_lmf:bread_slice",
+              "name": "lpsm_lmf:itemGroup.name.bread"
             },
             "items": []
           }
@@ -199,8 +199,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:peanut_butter_jelly_sandwich",
-              "name": "lpsm_morefood:itemGroup.name.sandwich"
+              "icon": "lpsm_lmf:peanut_butter_jelly_sandwich",
+              "name": "lpsm_lmf:itemGroup.name.sandwich"
             },
             "items": []
           }
@@ -211,8 +211,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:marshmallow",
-              "name": "lpsm_morefood:itemGroup.name.marshmallow"
+              "icon": "lpsm_lmf:marshmallow",
+              "name": "lpsm_lmf:itemGroup.name.marshmallow"
             },
             "items": []
           }
@@ -223,8 +223,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:peanut_butter_jelly_sandwich",
-              "name": "lpsm_morefood:itemGroup.name.sandwich"
+              "icon": "lpsm_lmf:peanut_butter_jelly_sandwich",
+              "name": "lpsm_lmf:itemGroup.name.sandwich"
             },
             "items": []
           }
@@ -235,8 +235,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:orange_jelly",
-              "name": "lpsm_morefood:itemGroup.name.jelly"
+              "icon": "lpsm_lmf:orange_jelly",
+              "name": "lpsm_lmf:itemGroup.name.jelly"
             },
             "items": []
           }
@@ -247,8 +247,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:maple_syrup",
-              "name": "lpsm_morefood:itemGroup.name.syrup"
+              "icon": "lpsm_lmf:maple_syrup",
+              "name": "lpsm_lmf:itemGroup.name.syrup"
             },
             "items": []
           }
@@ -259,8 +259,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:orange_beverage_powder",
-              "name": "lpsm_morefood:itemGroup.name.drink_mix"
+              "icon": "lpsm_lmf:orange_beverage_powder",
+              "name": "lpsm_lmf:itemGroup.name.drink_mix"
             },
             "items": []
           }
@@ -271,8 +271,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:orange_beverage",
-              "name": "lpsm_morefood:itemGroup.name.drink"
+              "icon": "lpsm_lmf:orange_beverage",
+              "name": "lpsm_lmf:itemGroup.name.drink"
             },
             "items": []
           }
@@ -283,8 +283,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:sugar_cookie",
-              "name": "lpsm_morefood:itemGroup.name.cookie"
+              "icon": "lpsm_lmf:sugar_cookie",
+              "name": "lpsm_lmf:itemGroup.name.cookie"
             },
             "items": []
           }
@@ -295,8 +295,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:milk_chocolate",
-              "name": "lpsm_morefood:itemGroup.name.chocolate_bar"
+              "icon": "lpsm_lmf:milk_chocolate",
+              "name": "lpsm_lmf:itemGroup.name.chocolate_bar"
             },
             "items": []
           }
@@ -307,8 +307,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:milk_chocolate_covered_apple",
-              "name": "lpsm_morefood:itemGroup.name.chocolate_covered"
+              "icon": "lpsm_lmf:milk_chocolate_covered_apple",
+              "name": "lpsm_lmf:itemGroup.name.chocolate_covered"
             },
             "items": []
           }
@@ -319,8 +319,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:chocolate_pudding",
-              "name": "lpsm_morefood:itemGroup.name.pudding"
+              "icon": "lpsm_lmf:chocolate_pudding",
+              "name": "lpsm_lmf:itemGroup.name.pudding"
             },
             "items": []
           }
@@ -331,8 +331,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:pink_cupcake",
-              "name": "lpsm_morefood:itemGroup.name.cupcake"
+              "icon": "lpsm_lmf:pink_cupcake",
+              "name": "lpsm_lmf:itemGroup.name.cupcake"
             },
             "items": []
           }
@@ -343,8 +343,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:large_pumpkin_pail",
-              "name": "lpsm_morefood:itemGroup.name.large_candy_pail"
+              "icon": "lpsm_lmf:large_pumpkin_pail",
+              "name": "lpsm_lmf:itemGroup.name.large_candy_pail"
             },
             "items": []
           }
@@ -355,8 +355,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:small_pumpkin_pail",
-              "name": "lpsm_morefood:itemGroup.name.small_candy_pail"
+              "icon": "lpsm_lmf:small_pumpkin_pail",
+              "name": "lpsm_lmf:itemGroup.name.small_candy_pail"
             },
             "items": []
           }
@@ -367,8 +367,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:tortilla",
-              "name": "lpsm_morefood:itemGroup.name.tortilla"
+              "icon": "lpsm_lmf:tortilla",
+              "name": "lpsm_lmf:itemGroup.name.tortilla"
             },
             "items": []
           }
@@ -379,8 +379,8 @@
         "groups": [
           {
             "group_identifier": {
-              "icon": "lpsm_morefood:pretzel",
-              "name": "lpsm_morefood:itemGroup.name.pretzel"
+              "icon": "lpsm_lmf:pretzel",
+              "name": "lpsm_lmf:itemGroup.name.pretzel"
             },
             "items": []
           }

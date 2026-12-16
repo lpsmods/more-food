@@ -1,0 +1,52 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:spaghetti"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#PX", "Y A"],
+    "key": {
+      "#": {
+        "item": "minecraft:cooked_beef"
+      },
+      "P": {
+        "item": "lpsm_lmf:pasta"
+      },
+      "X": {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      "Y": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "A": {
+        "item": "lpsm_lmf:onion"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:spaghetti"
+      },
+      {
+        "item": "lpsm_lmf:jar"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:pasta"
+      },
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      }
+    ]
+  }
+}

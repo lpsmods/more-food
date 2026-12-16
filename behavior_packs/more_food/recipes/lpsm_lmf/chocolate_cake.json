@@ -1,0 +1,59 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:chocolate_cake"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:cake",
+    "pattern": ["PYF", "SX#", "## "],
+    "key": {
+      "#": {
+        "item": "minecraft:cocoa_beans"
+      },
+      "P": {
+        "item": "minecraft:milk_bucket"
+      },
+      "X": {
+        "item": "minecraft:egg"
+      },
+      "Y": {
+        "item": "lpsm_lmf:icing"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:chocolate_cake"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:cocoa_beans"
+      },
+      {
+        "item": "minecraft:milk_bucket"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:icing"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:onion_rings"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["EFM", "OOO"],
+    "key": {
+      "E": {
+        "item": "minecraft:egg"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      }
+    },
+    "result": "lpsm_lmf:onion_rings",
+    "unlock": [
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      }
+    ]
+  }
+}

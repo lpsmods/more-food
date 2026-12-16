@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pound_cake"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["MBF", "SEV"],
+    "key": {
+      "M": {
+        "item": "minecraft:milk_bucket"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "E": {
+        "item": "minecraft:egg"
+      },
+      "V": {
+        "item": "lpsm_lmf:vanilla_extract"
+      }
+    },
+    "result": "lpsm_lmf:pound_cake",
+    "unlock": [
+      {
+        "item": "minecraft:milk_bucket"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      }
+    ]
+  }
+}

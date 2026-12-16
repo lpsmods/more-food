@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_lmf:marshmallow_on_a_stick"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "item": "lpsm_lmf:marshmallow"
+      },
+      {
+        "item": "minecraft:stick"
+      }
+    ],
+    "result": "lpsm_lmf:marshmallow_on_a_stick",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:marshmallow"
+      },
+      {
+        "item": "minecraft:stick"
+      }
+    ]
+  }
+}

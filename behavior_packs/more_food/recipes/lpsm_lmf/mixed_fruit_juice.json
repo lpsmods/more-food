@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:mixed_fruit_juice"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:juice",
+    "pattern": ["Y#A", " G"],
+    "key": {
+      "Y": {
+        "item": "lpsm_lmf:strawberry"
+      },
+      "#": {
+        "item": "minecraft:melon_slice"
+      },
+      "A": {
+        "item": "minecraft:sweet_berries"
+      },
+      "G": {
+        "item": "lpsm_lmf:tumbler_glass"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:mixed_fruit_juice"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:strawberry"
+      },
+      {
+        "item": "minecraft:melon_slice"
+      },
+      {
+        "item": "lpsm_lmf:tumbler_glass"
+      },
+      {
+        "item": "minecraft:sweet_berries"
+      },
+      {
+        "item": "lpsm_lmf:grape"
+      },
+      {
+        "item": "lpsm_lmf:banana"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      }
+    ]
+  }
+}

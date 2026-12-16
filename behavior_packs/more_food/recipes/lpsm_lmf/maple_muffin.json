@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:maple_muffin"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["FUS", "MBY"],
+    "key": {
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "U": {
+        "item": "minecraft:sugar"
+      },
+      "S": {
+        "item": "lpsm_lmf:salt"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      },
+      "Y": {
+        "item": "lpsm_lmf:maple_syrup"
+      }
+    },
+    "result": "lpsm_lmf:maple_muffin",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "lpsm_lmf:salt"
+      },
+      {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:maple_syrup"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:beef_pie"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:pie",
+    "pattern": ["###", " P "],
+    "key": {
+      "#": {
+        "item": "minecraft:cooked_beef"
+      },
+      "P": {
+        "item": "lpsm_lmf:pie_crust"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:beef_pie"
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:pie_crust"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:flour_from_soybeans"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["# #", " # "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:soybeans"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:flour"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:soybeans"
+      }
+    ]
+  }
+}

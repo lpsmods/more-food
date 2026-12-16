@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:peppermint_extract"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["PPP", " B "],
+    "key": {
+      "P": {
+        "item": "lpsm_lmf:peppermint"
+      },
+      "B": {
+        "item": "lpsm_lmf:bottle"
+      }
+    },
+    "result": "lpsm_lmf:peppermint_extract",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:peppermint"
+      },
+      {
+        "item": "lpsm_lmf:bottle"
+      }
+    ]
+  }
+}

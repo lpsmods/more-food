@@ -1,0 +1,41 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:waffle"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#W#", " B "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:pancake_mix"
+      },
+      "W": {
+        "item": "minecraft:water_bucket"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:waffle",
+        "count": 20
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:pancake_mix"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      }
+    ]
+  }
+}

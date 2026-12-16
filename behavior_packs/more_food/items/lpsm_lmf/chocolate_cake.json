@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_lmf:chocolate_cake",
+      "menu_category": {
+        "group": "lpsm_lmf:itemGroup.name.cake",
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "lpsm_lmf:chocolate_cake",
+      "minecraft:block_placer": {
+        "block": "lpsm_lmf:chocolate_cake"
+      }
+    }
+  }
+}

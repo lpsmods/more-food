@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:coconut_milk"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#", "P"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:coconut"
+      },
+      "P": {
+        "item": "lpsm_lmf:bottle"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:coconut_milk"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:coconut"
+      },
+      {
+        "item": "lpsm_lmf:bottle"
+      }
+    ]
+  }
+}

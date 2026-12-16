@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:oatmeal_cookie"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["SEF", "VBO"],
+    "key": {
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "E": {
+        "item": "minecraft:egg"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "V": {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      },
+      "O": {
+        "item": "lpsm_lmf:oats"
+      }
+    },
+    "result": "lpsm_lmf:oatmeal_cookie",
+    "unlock": [
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:oats"
+      }
+    ]
+  }
+}

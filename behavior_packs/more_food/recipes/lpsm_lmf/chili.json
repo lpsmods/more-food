@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:chili"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["CBT", "O# "],
+    "key": {
+      "C": {
+        "item": "minecraft:cooked_beef"
+      },
+      "B": {
+        "item": "lpsm_lmf:beans"
+      },
+      "T": {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      },
+      "#": {
+        "item": "minecraft:bowl"
+      }
+    },
+    "result": "lpsm_lmf:chili",
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:beans"
+      },
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "minecraft:bowl"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:beef_ravioli"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["CTC", "OPG"],
+    "key": {
+      "C": {
+        "item": "minecraft:cooked_beef"
+      },
+      "P": {
+        "item": "lpsm_lmf:pasta"
+      },
+      "T": {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      },
+      "G": {
+        "item": "lpsm_lmf:garlic"
+      }
+    },
+    "result": "lpsm_lmf:beef_ravioli",
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:pasta"
+      },
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "lpsm_lmf:garlic"
+      }
+    ]
+  }
+}

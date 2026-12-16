@@ -1,0 +1,51 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:spaghetti_with_meatballs"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["SSS", "SPU", "TLO"],
+    "key": {
+      "S": {
+        "item": "minecraft:cooked_beef"
+      },
+      "P": {
+        "item": "lpsm_lmf:pasta"
+      },
+      "U": {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      "T": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "L": {
+        "item": "lpsm_lmf:lettuce"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      }
+    },
+    "result": "lpsm_lmf:spaghetti_with_meatballs",
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:pasta"
+      },
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:lettuce"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      }
+    ]
+  }
+}

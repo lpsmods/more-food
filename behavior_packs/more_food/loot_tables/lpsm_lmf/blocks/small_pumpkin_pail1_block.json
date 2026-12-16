@@ -1,0 +1,110 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_lmf:small_pumpkin_pail1",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "random_chance",
+          "chance": 0.2
+        }
+      ],
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_lmf:ghast_cookie",
+          "weight": 5
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:black_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:blue_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:brown_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:cyan_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:gray_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:green_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:light_blue_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:light_gray_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:lime_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:magenta_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:orange_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:pink_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:purple_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:red_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:white_candy",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "lpsm_lmf:yellow_candy",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

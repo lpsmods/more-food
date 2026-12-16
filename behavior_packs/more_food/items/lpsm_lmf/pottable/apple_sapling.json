@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_lmf:apple_sapling",
+      "menu_category": {
+        "category": "nature",
+        "group": "minecraft:itemGroup.name.sapling"
+      }
+    },
+    "components": {
+      "lpsm_lmf:sapling": {},
+      "minecraft:icon": "lpsm_lmf:apple_sapling",
+      "minecraft:block_placer": {
+        "block": "lpsm_lmf:apple_sapling_block"
+      },
+      "minecraft:compostable": {
+        "composting_chance": 30
+      }
+    }
+  }
+}

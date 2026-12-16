@@ -1,0 +1,43 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pasta"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#PX", " B "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:salt"
+      },
+      "P": {
+        "item": "lpsm_lmf:flour"
+      },
+      "X": {
+        "item": "minecraft:egg"
+      },
+      "B": {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pasta"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:salt"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:oatmeal"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["OOO", "BOM", " L "],
+    "key": {
+      "O": {
+        "item": "lpsm_lmf:oats"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      },
+      "M": {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      "L": {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    },
+    "result": "lpsm_lmf:oatmeal",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:oats"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "lpsm_lmf:milk_bottle"
+      },
+      {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    ]
+  }
+}

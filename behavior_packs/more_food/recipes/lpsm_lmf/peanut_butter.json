@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:peanut_butter"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["POP", " J "],
+    "key": {
+      "P": {
+        "item": "lpsm_lmf:peanut"
+      },
+      "O": {
+        "item": "lpsm_lmf:oil"
+      },
+      "J": {
+        "item": "lpsm_lmf:jar"
+      }
+    },
+    "result": "lpsm_lmf:peanut_butter",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:peanut"
+      },
+      {
+        "item": "lpsm_lmf:oil"
+      },
+      {
+        "item": "lpsm_lmf:jar"
+      }
+    ]
+  }
+}

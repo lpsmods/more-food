@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_lmf:yellow_dye_from_banana"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "item": "lpsm_lmf:banana"
+      },
+      {
+        "item": "lpsm_lmf:banana"
+      }
+    ],
+    "result": {
+      "item": "minecraft:yellow_dye",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:banana"
+      },
+      {
+        "item": "lpsm_lmf:banana"
+      }
+    ]
+  }
+}

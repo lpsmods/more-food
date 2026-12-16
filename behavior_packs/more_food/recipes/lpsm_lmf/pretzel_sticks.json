@@ -1,0 +1,24 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pretzel_sticks"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["PPP"],
+    "key": {
+      "P": {
+        "item": "lpsm_lmf:pretzel"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:pretzel_sticks",
+      "count": 9
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:pretzel"
+      }
+    ]
+  }
+}

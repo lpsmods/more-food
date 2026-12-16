@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pizza_crust"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", " P "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:dough"
+      },
+      "P": {
+        "item": "lpsm_lmf:flour"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pizza_crust"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:dough"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      }
+    ]
+  }
+}

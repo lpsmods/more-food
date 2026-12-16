@@ -1,0 +1,39 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pork_sausage_burger"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["BT", "SS", "L "],
+    "key": {
+      "B": {
+        "item": "lpsm_lmf:burger_bun"
+      },
+      "T": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "S": {
+        "item": "lpsm_lmf:cooked_breakfast_sausage"
+      },
+      "L": {
+        "item": "lpsm_lmf:lettuce"
+      }
+    },
+    "result": "lpsm_lmf:pork_sausage_burger",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:burger_bun"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:cooked_breakfast_sausage"
+      },
+      {
+        "item": "lpsm_lmf:lettuce"
+      }
+    ]
+  }
+}

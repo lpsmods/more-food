@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:garlic_mashed_potatoes"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", " BG"],
+    "key": {
+      "#": {
+        "item": "minecraft:potato"
+      },
+      "B": {
+        "item": "lpsm_lmf:large_bowl"
+      },
+      "G": {
+        "item": "lpsm_lmf:garlic"
+      }
+    },
+    "result": "lpsm_lmf:garlic_mashed_potatoes",
+    "unlock": [
+      {
+        "item": "minecraft:potato"
+      },
+      {
+        "item": "lpsm_lmf:large_bowl"
+      },
+      {
+        "item": "lpsm_lmf:garlic"
+      }
+    ]
+  }
+}

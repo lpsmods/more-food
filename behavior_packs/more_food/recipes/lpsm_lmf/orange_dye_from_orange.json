@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_lmf:orange_dye_from_orange"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "item": "lpsm_lmf:orange"
+      },
+      {
+        "item": "lpsm_lmf:orange"
+      }
+    ],
+    "result": {
+      "item": "minecraft:orange_dye",
+      "count": 2
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:orange"
+      },
+      {
+        "item": "lpsm_lmf:orange"
+      }
+    ]
+  }
+}

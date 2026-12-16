@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:tortilla"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#", "P", "X"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:flour"
+      },
+      "P": {
+        "item": "lpsm_lmf:salt"
+      },
+      "X": {
+        "item": "minecraft:potion",
+        "data": 0
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:tortilla"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:salt"
+      },
+      {
+        "item": "minecraft:potion",
+        "data": 0
+      }
+    ]
+  }
+}

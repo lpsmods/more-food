@@ -1,0 +1,59 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:hamburger"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [" #P", " AB", "CXY"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:burger_bun"
+      },
+      "P": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "A": {
+        "item": "lpsm_lmf:lettuce"
+      },
+      "B": {
+        "item": "lpsm_lmf:onion"
+      },
+      "C": {
+        "item": "lpsm_lmf:pickles"
+      },
+      "X": {
+        "item": "lpsm_lmf:hamburger_patty"
+      },
+      "Y": {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:hamburger"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:burger_bun"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:lettuce"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "lpsm_lmf:pickles"
+      },
+      {
+        "item": "lpsm_lmf:hamburger_patty"
+      },
+      {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    ]
+  }
+}

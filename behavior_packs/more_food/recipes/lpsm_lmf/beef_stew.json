@@ -1,0 +1,45 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:beef_stew"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["EPE", "OBF"],
+    "key": {
+      "E": {
+        "item": "minecraft:cooked_beef"
+      },
+      "P": {
+        "item": "minecraft:baked_potato"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      },
+      "B": {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    },
+    "result": "lpsm_lmf:beef_stew",
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "minecraft:baked_potato"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:large_bowl"
+      }
+    ]
+  }
+}

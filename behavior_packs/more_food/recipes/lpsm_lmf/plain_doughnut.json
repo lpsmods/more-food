@@ -1,0 +1,48 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:plain_doughnut"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:doughnut",
+    "pattern": ["#PX", " YA"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:butter"
+      },
+      "P": {
+        "item": "minecraft:sugar"
+      },
+      "X": {
+        "item": "lpsm_lmf:yeast"
+      },
+      "Y": {
+        "item": "lpsm_lmf:flour"
+      },
+      "A": {
+        "item": "minecraft:egg"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:plain_doughnut"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "lpsm_lmf:yeast"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "minecraft:egg"
+      }
+    ]
+  }
+}

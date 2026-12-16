@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:tomato_puree"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "###", " P "],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "P": {
+        "item": "lpsm_lmf:jar"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:jar"
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pancakes"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#WB"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:pancake_mix"
+      },
+      "W": {
+        "item": "minecraft:water_bucket"
+      },
+      "B": {
+        "item": "lpsm_lmf:butter"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pancakes",
+        "count": 10
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:pancake_mix"
+      },
+      {
+        "item": "minecraft:water_bucket"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      }
+    ]
+  }
+}

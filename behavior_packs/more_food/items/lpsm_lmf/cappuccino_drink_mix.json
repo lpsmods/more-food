@@ -1,0 +1,15 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_lmf:cappuccino_drink_mix",
+      "menu_category": {
+        "category": "equipment",
+        "group": "lpsm_lmf:itemGroup.name.drink_mix"
+      }
+    },
+    "components": {
+      "minecraft:icon": "lpsm_lmf:cappuccino_drink_mix"
+    }
+  }
+}

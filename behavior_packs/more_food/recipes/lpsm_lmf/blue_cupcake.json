@@ -1,0 +1,60 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:blue_cupcake"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:cupcake",
+    "pattern": [" # ", "PXY", "ABC"],
+    "key": {
+      "#": {
+        "item": "minecraft:blue_dye"
+      },
+      "P": {
+        "item": "lpsm_lmf:butter"
+      },
+      "X": {
+        "item": "minecraft:sugar"
+      },
+      "Y": {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      "A": {
+        "item": "lpsm_lmf:icing"
+      },
+      "B": {
+        "item": "lpsm_lmf:flour"
+      },
+      "C": {
+        "item": "minecraft:egg"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:blue_cupcake"
+    },
+    "unlock": [
+      {
+        "item": "minecraft:blue_dye"
+      },
+      {
+        "item": "lpsm_lmf:butter"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "lpsm_lmf:vanilla_extract"
+      },
+      {
+        "item": "lpsm_lmf:icing"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "minecraft:egg"
+      }
+    ]
+  }
+}

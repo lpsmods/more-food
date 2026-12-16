@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:jam"
+    },
+    "tags": ["crafting_table"],
+    "group": "morefood",
+    "pattern": ["LSB", " J "],
+    "key": {
+      "L": {
+        "item": "lpsm_lmf:lemon"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "B": {
+        "item": "minecraft:sweet_berries"
+      },
+      "J": {
+        "item": "lpsm_lmf:jar"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:jam"
+    },
+    "unlock": [
+      {
+        "item": "lpsm_lmf:lemon"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:sweet_berries"
+      },
+      {
+        "item": "lpsm_lmf:jar"
+      }
+    ]
+  }
+}

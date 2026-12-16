@@ -1,0 +1,21 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pulp_from_beverage_cup"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:beverage_cup"
+      }
+    },
+    "result": "lpsm_lmf:pulp",
+    "unlock": [
+      {
+        "item": "lpsm_lmf:beverage_cup"
+      }
+    ]
+  }
+}

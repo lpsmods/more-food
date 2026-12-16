@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:burrito"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["B#R", "EOC"],
+    "key": {
+      "B": {
+        "item": "minecraft:cooked_beef"
+      },
+      "#": {
+        "item": "lpsm_lmf:tortilla"
+      },
+      "R": {
+        "item": "lpsm_lmf:rice"
+      },
+      "E": {
+        "item": "lpsm_lmf:beans"
+      },
+      "O": {
+        "item": "lpsm_lmf:sweet_corn"
+      },
+      "C": {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:burrito"
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cooked_beef"
+      },
+      {
+        "item": "lpsm_lmf:tortilla"
+      },
+      {
+        "item": "lpsm_lmf:rice"
+      },
+      {
+        "item": "lpsm_lmf:beans"
+      },
+      {
+        "item": "lpsm_lmf:sweet_corn"
+      },
+      {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    ]
+  }
+}

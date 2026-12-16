@@ -1,0 +1,64 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pizza"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#P ", "XY ", "ZAB"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:cheese_wedge"
+      },
+      "P": {
+        "item": "lpsm_lmf:onion"
+      },
+      "X": {
+        "item": "lpsm_lmf:cooked_breakfast_sausage"
+      },
+      "Y": {
+        "item": "minecraft:cooked_chicken"
+      },
+      "Z": {
+        "item": "lpsm_lmf:tomato"
+      },
+      "A": {
+        "item": "lpsm_lmf:pizza_crust"
+      },
+      "B": {
+        "item": "lpsm_lmf:tomato_puree"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pizza"
+      },
+      {
+        "item": "lpsm_lmf:jar"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:cheese_wedge"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "lpsm_lmf:cooked_breakfast_sausage"
+      },
+      {
+        "item": "minecraft:cooked_chicken"
+      },
+      {
+        "item": "lpsm_lmf:tomato"
+      },
+      {
+        "item": "lpsm_lmf:pizza_crust"
+      },
+      {
+        "item": "lpsm_lmf:tomato_puree"
+      }
+    ]
+  }
+}

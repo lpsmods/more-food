@@ -4,1529 +4,1529 @@
   "padding": 8,
   "num_mip_levels": 4,
   "texture_data": {
-    "lpsm_morefood:almond_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/almond_planks"]
+    "lpsm_lmf:almond_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/almond_planks"]
     },
-    "lpsm_morefood:apple_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/apple_planks"]
+    "lpsm_lmf:apple_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/apple_planks"]
     },
-    "lpsm_morefood:avocado_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/avocado_planks"]
+    "lpsm_lmf:avocado_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/avocado_planks"]
     },
-    "lpsm_morefood:banana_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/banana_planks"]
+    "lpsm_lmf:banana_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/banana_planks"]
     },
-    "lpsm_morefood:lemon_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/lemon_planks"]
+    "lpsm_lmf:lemon_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/lemon_planks"]
     },
-    "lpsm_morefood:olive_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/olive_planks"]
+    "lpsm_lmf:olive_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/olive_planks"]
     },
-    "lpsm_morefood:orange_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/orange_planks"]
+    "lpsm_lmf:orange_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/orange_planks"]
     },
-    "lpsm_morefood:palm_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/palm_planks"]
+    "lpsm_lmf:palm_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/palm_planks"]
     },
-    "lpsm_morefood:plum_planks": {
-      "textures": ["textures/lpsm/morefood/blocks/planks/plum_planks"]
+    "lpsm_lmf:plum_planks": {
+      "textures": ["textures/lpsm_lmf/blocks/planks/plum_planks"]
     },
-    "lpsm_morefood:almond_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/almond_leaves"]
+    "lpsm_lmf:almond_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/almond_leaves"]
     },
-    "lpsm_morefood:apple_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/apple_leaves"]
+    "lpsm_lmf:apple_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/apple_leaves"]
     },
-    "lpsm_morefood:avocado_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/avocado_leaves"]
+    "lpsm_lmf:avocado_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/avocado_leaves"]
     },
-    "lpsm_morefood:banana_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/banana_leaves"]
+    "lpsm_lmf:banana_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/banana_leaves"]
     },
-    "lpsm_morefood:lemon_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/lemon_leaves"]
+    "lpsm_lmf:lemon_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/lemon_leaves"]
     },
-    "lpsm_morefood:olive_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/olive_leaves"]
+    "lpsm_lmf:olive_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/olive_leaves"]
     },
-    "lpsm_morefood:orange_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/orange_leaves"]
+    "lpsm_lmf:orange_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/orange_leaves"]
     },
-    "lpsm_morefood:palm_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/palm_leaves"]
+    "lpsm_lmf:palm_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/palm_leaves"]
     },
-    "lpsm_morefood:plum_leaves": {
-      "textures": ["textures/lpsm/morefood/blocks/leaves/plum_leaves"]
+    "lpsm_lmf:plum_leaves": {
+      "textures": ["textures/lpsm_lmf/blocks/leaves/plum_leaves"]
     },
-    "lpsm_morefood:almond_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/almond_log"]
+    "lpsm_lmf:almond_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/almond_log"]
     },
-    "lpsm_morefood:apple_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/apple_log"]
+    "lpsm_lmf:apple_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/apple_log"]
     },
-    "lpsm_morefood:avocado_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/avocado_log"]
+    "lpsm_lmf:avocado_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/avocado_log"]
     },
-    "lpsm_morefood:banana_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/banana_log"]
+    "lpsm_lmf:banana_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/banana_log"]
     },
-    "lpsm_morefood:lemon_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/lemon_log"]
+    "lpsm_lmf:lemon_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/lemon_log"]
     },
-    "lpsm_morefood:olive_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/olive_log"]
+    "lpsm_lmf:olive_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/olive_log"]
     },
-    "lpsm_morefood:orange_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/orange_log"]
+    "lpsm_lmf:orange_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/orange_log"]
     },
-    "lpsm_morefood:palm_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/palm_log"]
+    "lpsm_lmf:palm_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/palm_log"]
     },
-    "lpsm_morefood:plum_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/plum_log"]
+    "lpsm_lmf:plum_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/plum_log"]
     },
-    "lpsm_morefood:almond_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/almond_log_top"]
+    "lpsm_lmf:almond_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/almond_log_top"]
     },
-    "lpsm_morefood:apple_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/apple_log_top"]
+    "lpsm_lmf:apple_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/apple_log_top"]
     },
-    "lpsm_morefood:avocado_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/avocado_log_top"]
+    "lpsm_lmf:avocado_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/avocado_log_top"]
     },
-    "lpsm_morefood:banana_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/banana_log_top"]
+    "lpsm_lmf:banana_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/banana_log_top"]
     },
-    "lpsm_morefood:lemon_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/lemon_log_top"]
+    "lpsm_lmf:lemon_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/lemon_log_top"]
     },
-    "lpsm_morefood:olive_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/olive_log_top"]
+    "lpsm_lmf:olive_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/olive_log_top"]
     },
-    "lpsm_morefood:orange_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/orange_log_top"]
+    "lpsm_lmf:orange_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/orange_log_top"]
     },
-    "lpsm_morefood:palm_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/palm_log_top"]
+    "lpsm_lmf:palm_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/palm_log_top"]
     },
-    "lpsm_morefood:plum_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/plum_log_top"]
+    "lpsm_lmf:plum_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/plum_log_top"]
     },
-    "lpsm_morefood:stripped_almond_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_almond_log"]
+    "lpsm_lmf:stripped_almond_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_almond_log"]
     },
-    "lpsm_morefood:stripped_apple_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_apple_log"]
+    "lpsm_lmf:stripped_apple_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_apple_log"]
     },
-    "lpsm_morefood:stripped_avocado_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_avocado_log"]
+    "lpsm_lmf:stripped_avocado_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_avocado_log"]
     },
-    "lpsm_morefood:stripped_banana_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_banana_log"]
+    "lpsm_lmf:stripped_banana_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_banana_log"]
     },
-    "lpsm_morefood:stripped_lemon_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_lemon_log"]
+    "lpsm_lmf:stripped_lemon_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_lemon_log"]
     },
-    "lpsm_morefood:stripped_olive_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_olive_log"]
+    "lpsm_lmf:stripped_olive_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_olive_log"]
     },
-    "lpsm_morefood:stripped_orange_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_orange_log"]
+    "lpsm_lmf:stripped_orange_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_orange_log"]
     },
-    "lpsm_morefood:stripped_palm_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_palm_log"]
+    "lpsm_lmf:stripped_palm_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_palm_log"]
     },
-    "lpsm_morefood:stripped_plum_log": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_plum_log"]
+    "lpsm_lmf:stripped_plum_log": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_plum_log"]
     },
-    "lpsm_morefood:stripped_almond_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_almond_log_top"]
+    "lpsm_lmf:stripped_almond_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_almond_log_top"]
     },
-    "lpsm_morefood:stripped_apple_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_apple_log_top"]
+    "lpsm_lmf:stripped_apple_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_apple_log_top"]
     },
-    "lpsm_morefood:stripped_avocado_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_avocado_log_top"]
+    "lpsm_lmf:stripped_avocado_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_avocado_log_top"]
     },
-    "lpsm_morefood:stripped_banana_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_banana_log_top"]
+    "lpsm_lmf:stripped_banana_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_banana_log_top"]
     },
-    "lpsm_morefood:stripped_lemon_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_lemon_log_top"]
+    "lpsm_lmf:stripped_lemon_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_lemon_log_top"]
     },
-    "lpsm_morefood:stripped_olive_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_olive_log_top"]
+    "lpsm_lmf:stripped_olive_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_olive_log_top"]
     },
-    "lpsm_morefood:stripped_orange_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_orange_log_top"]
+    "lpsm_lmf:stripped_orange_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_orange_log_top"]
     },
-    "lpsm_morefood:stripped_palm_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_palm_log_top"]
+    "lpsm_lmf:stripped_palm_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_palm_log_top"]
     },
-    "lpsm_morefood:stripped_plum_log_top": {
-      "textures": ["textures/lpsm/morefood/blocks/logs/stripped_plum_log_top"]
+    "lpsm_lmf:stripped_plum_log_top": {
+      "textures": ["textures/lpsm_lmf/blocks/logs/stripped_plum_log_top"]
     },
     "cake_top": {
-      "textures": "textures/lpsm/morefood/cake_top"
+      "textures": "textures/lpsm_lmf/cake_top"
     },
-    "lpsm_morefood:legacy": {
-      "textures": "textures/lpsm/morefood/legacy"
+    "lpsm_lmf:legacy": {
+      "textures": "textures/lpsm_lmf/legacy"
     },
-    "lpsm_morefood:cake_with_cherries_top": {
-      "textures": "textures/lpsm/morefood/blocks/cake_with_cherries_top"
+    "lpsm_lmf:cake_with_cherries_top": {
+      "textures": "textures/lpsm_lmf/blocks/cake_with_cherries_top"
     },
-    "lpsm_morefood:cake_with_cherries_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/cake_with_cherries_bottom"
+    "lpsm_lmf:cake_with_cherries_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/cake_with_cherries_bottom"
     },
-    "lpsm_morefood:cake_with_cherries_side": {
-      "textures": "textures/lpsm/morefood/blocks/cake_with_cherries_side"
+    "lpsm_lmf:cake_with_cherries_side": {
+      "textures": "textures/lpsm_lmf/blocks/cake_with_cherries_side"
     },
-    "lpsm_morefood:cake_with_cherries_inner": {
-      "textures": "textures/lpsm/morefood/blocks/cake_with_cherries_inner"
+    "lpsm_lmf:cake_with_cherries_inner": {
+      "textures": "textures/lpsm_lmf/blocks/cake_with_cherries_inner"
     },
-    "lpsm_morefood:lemon_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/lemon_sapling"
+    "lpsm_lmf:lemon_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/lemon_sapling"
     },
-    "lpsm_morefood:apple_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/apple_sapling"
+    "lpsm_lmf:apple_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/apple_sapling"
     },
-    "lpsm_morefood:banana_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/banana_sapling"
+    "lpsm_lmf:banana_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/banana_sapling"
     },
-    "lpsm_morefood:hanging_coconut_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_0"
+    "lpsm_lmf:hanging_coconut_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_0"
     },
-    "lpsm_morefood:hanging_coconut_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_0"
+    "lpsm_lmf:hanging_coconut_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_0"
     },
-    "lpsm_morefood:hanging_coconut_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_1"
+    "lpsm_lmf:hanging_coconut_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_1"
     },
-    "lpsm_morefood:hanging_coconut_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_1"
+    "lpsm_lmf:hanging_coconut_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_1"
     },
-    "lpsm_morefood:hanging_coconut_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_2"
+    "lpsm_lmf:hanging_coconut_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_2"
     },
-    "lpsm_morefood:hanging_coconut_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_2"
+    "lpsm_lmf:hanging_coconut_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_2"
     },
-    "lpsm_morefood:hanging_coconut_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_2"
+    "lpsm_lmf:hanging_coconut_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_2"
     },
-    "lpsm_morefood:hanging_coconut_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_coconut_stage_3"
+    "lpsm_lmf:hanging_coconut_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_coconut_stage_3"
     },
-    "lpsm_morefood:hanging_apple_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_0"
+    "lpsm_lmf:hanging_apple_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_0"
     },
-    "lpsm_morefood:hanging_apple_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_0"
+    "lpsm_lmf:hanging_apple_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_0"
     },
-    "lpsm_morefood:hanging_apple_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_1"
+    "lpsm_lmf:hanging_apple_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_1"
     },
-    "lpsm_morefood:hanging_apple_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_1"
+    "lpsm_lmf:hanging_apple_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_1"
     },
-    "lpsm_morefood:hanging_apple_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_2"
+    "lpsm_lmf:hanging_apple_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_2"
     },
-    "lpsm_morefood:hanging_apple_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_2"
+    "lpsm_lmf:hanging_apple_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_2"
     },
-    "lpsm_morefood:hanging_apple_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_2"
+    "lpsm_lmf:hanging_apple_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_2"
     },
-    "lpsm_morefood:hanging_apple_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_apple_stage_3"
+    "lpsm_lmf:hanging_apple_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_apple_stage_3"
     },
-    "lpsm_morefood:hanging_banana_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_0"
+    "lpsm_lmf:hanging_banana_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_0"
     },
-    "lpsm_morefood:hanging_banana_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_0"
+    "lpsm_lmf:hanging_banana_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_0"
     },
-    "lpsm_morefood:hanging_banana_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_1"
+    "lpsm_lmf:hanging_banana_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_1"
     },
-    "lpsm_morefood:hanging_banana_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_1"
+    "lpsm_lmf:hanging_banana_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_1"
     },
-    "lpsm_morefood:hanging_banana_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_2"
+    "lpsm_lmf:hanging_banana_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_2"
     },
-    "lpsm_morefood:hanging_banana_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_2"
+    "lpsm_lmf:hanging_banana_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_2"
     },
-    "lpsm_morefood:hanging_banana_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_2"
+    "lpsm_lmf:hanging_banana_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_2"
     },
-    "lpsm_morefood:hanging_banana_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_banana_stage_3"
+    "lpsm_lmf:hanging_banana_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_banana_stage_3"
     },
-    "lpsm_morefood:hanging_orange_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_0"
+    "lpsm_lmf:hanging_orange_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_0"
     },
-    "lpsm_morefood:hanging_orange_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_0"
+    "lpsm_lmf:hanging_orange_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_0"
     },
-    "lpsm_morefood:hanging_orange_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_1"
+    "lpsm_lmf:hanging_orange_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_1"
     },
-    "lpsm_morefood:hanging_orange_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_1"
+    "lpsm_lmf:hanging_orange_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_1"
     },
-    "lpsm_morefood:hanging_orange_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_2"
+    "lpsm_lmf:hanging_orange_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_2"
     },
-    "lpsm_morefood:hanging_orange_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_2"
+    "lpsm_lmf:hanging_orange_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_2"
     },
-    "lpsm_morefood:hanging_orange_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_2"
+    "lpsm_lmf:hanging_orange_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_2"
     },
-    "lpsm_morefood:hanging_orange_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_orange_stage_3"
+    "lpsm_lmf:hanging_orange_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_orange_stage_3"
     },
-    "lpsm_morefood:hanging_plum_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_0"
+    "lpsm_lmf:hanging_plum_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_0"
     },
-    "lpsm_morefood:hanging_plum_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_0"
+    "lpsm_lmf:hanging_plum_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_0"
     },
-    "lpsm_morefood:hanging_plum_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_1"
+    "lpsm_lmf:hanging_plum_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_1"
     },
-    "lpsm_morefood:hanging_plum_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_1"
+    "lpsm_lmf:hanging_plum_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_1"
     },
-    "lpsm_morefood:hanging_plum_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_2"
+    "lpsm_lmf:hanging_plum_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_2"
     },
-    "lpsm_morefood:hanging_plum_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_2"
+    "lpsm_lmf:hanging_plum_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_2"
     },
-    "lpsm_morefood:hanging_plum_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_2"
+    "lpsm_lmf:hanging_plum_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_2"
     },
-    "lpsm_morefood:hanging_plum_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_plum_stage_3"
+    "lpsm_lmf:hanging_plum_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_plum_stage_3"
     },
-    "lpsm_morefood:hanging_olives_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_0"
+    "lpsm_lmf:hanging_olives_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_0"
     },
-    "lpsm_morefood:hanging_olives_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_0"
+    "lpsm_lmf:hanging_olives_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_0"
     },
-    "lpsm_morefood:hanging_olives_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_1"
+    "lpsm_lmf:hanging_olives_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_1"
     },
-    "lpsm_morefood:hanging_olives_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_1"
+    "lpsm_lmf:hanging_olives_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_1"
     },
-    "lpsm_morefood:hanging_olives_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_2"
+    "lpsm_lmf:hanging_olives_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_2"
     },
-    "lpsm_morefood:hanging_olives_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_2"
+    "lpsm_lmf:hanging_olives_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_2"
     },
-    "lpsm_morefood:hanging_olives_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_2"
+    "lpsm_lmf:hanging_olives_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_2"
     },
-    "lpsm_morefood:hanging_olives_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_olives_stage_3"
+    "lpsm_lmf:hanging_olives_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_olives_stage_3"
     },
-    "lpsm_morefood:hanging_lemon_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_0"
+    "lpsm_lmf:hanging_lemon_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_0"
     },
-    "lpsm_morefood:hanging_lemon_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_0"
+    "lpsm_lmf:hanging_lemon_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_0"
     },
-    "lpsm_morefood:hanging_lemon_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_1"
+    "lpsm_lmf:hanging_lemon_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_1"
     },
-    "lpsm_morefood:hanging_lemon_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_1"
+    "lpsm_lmf:hanging_lemon_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_1"
     },
-    "lpsm_morefood:hanging_lemon_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_2"
+    "lpsm_lmf:hanging_lemon_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_2"
     },
-    "lpsm_morefood:hanging_lemon_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_2"
+    "lpsm_lmf:hanging_lemon_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_2"
     },
-    "lpsm_morefood:hanging_lemon_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_2"
+    "lpsm_lmf:hanging_lemon_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_2"
     },
-    "lpsm_morefood:hanging_lemon_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_lemon_stage_3"
+    "lpsm_lmf:hanging_lemon_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_lemon_stage_3"
     },
-    "lpsm_morefood:barley_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_0"
+    "lpsm_lmf:barley_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_0"
     },
-    "lpsm_morefood:barley_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_1"
+    "lpsm_lmf:barley_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_1"
     },
-    "lpsm_morefood:barley_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_2"
+    "lpsm_lmf:barley_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_2"
     },
-    "lpsm_morefood:barley_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_3"
+    "lpsm_lmf:barley_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_3"
     },
-    "lpsm_morefood:barley_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_4"
+    "lpsm_lmf:barley_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_4"
     },
-    "lpsm_morefood:barley_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_5"
+    "lpsm_lmf:barley_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_5"
     },
-    "lpsm_morefood:barley_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_6"
+    "lpsm_lmf:barley_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_6"
     },
-    "lpsm_morefood:barley_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/barley_stage_7"
+    "lpsm_lmf:barley_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/barley_stage_7"
     },
-    "lpsm_morefood:hops_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_0"
+    "lpsm_lmf:hops_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_0"
     },
-    "lpsm_morefood:hops_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_1"
+    "lpsm_lmf:hops_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_1"
     },
-    "lpsm_morefood:hops_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_2"
+    "lpsm_lmf:hops_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_2"
     },
-    "lpsm_morefood:hops_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_3"
+    "lpsm_lmf:hops_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_3"
     },
-    "lpsm_morefood:hops_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_4"
+    "lpsm_lmf:hops_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_4"
     },
-    "lpsm_morefood:hops_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_5"
+    "lpsm_lmf:hops_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_5"
     },
-    "lpsm_morefood:hops_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_6"
+    "lpsm_lmf:hops_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_6"
     },
-    "lpsm_morefood:hops_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hops_stage_7"
+    "lpsm_lmf:hops_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hops_stage_7"
     },
-    "lpsm_morefood:lettuce_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_0"
+    "lpsm_lmf:lettuce_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_0"
     },
-    "lpsm_morefood:lettuce_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_0"
+    "lpsm_lmf:lettuce_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_0"
     },
-    "lpsm_morefood:lettuce_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_1"
+    "lpsm_lmf:lettuce_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_1"
     },
-    "lpsm_morefood:lettuce_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_1"
+    "lpsm_lmf:lettuce_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_1"
     },
-    "lpsm_morefood:lettuce_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_2"
+    "lpsm_lmf:lettuce_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_2"
     },
-    "lpsm_morefood:lettuce_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_2"
+    "lpsm_lmf:lettuce_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_2"
     },
-    "lpsm_morefood:lettuce_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_2"
+    "lpsm_lmf:lettuce_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_2"
     },
-    "lpsm_morefood:lettuce_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_stage_3"
+    "lpsm_lmf:lettuce_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_stage_3"
     },
-    "lpsm_morefood:onion_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_0"
+    "lpsm_lmf:onion_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_0"
     },
-    "lpsm_morefood:onion_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_0"
+    "lpsm_lmf:onion_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_0"
     },
-    "lpsm_morefood:onion_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_1"
+    "lpsm_lmf:onion_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_1"
     },
-    "lpsm_morefood:onion_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_1"
+    "lpsm_lmf:onion_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_1"
     },
-    "lpsm_morefood:onion_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_2"
+    "lpsm_lmf:onion_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_2"
     },
-    "lpsm_morefood:onion_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_2"
+    "lpsm_lmf:onion_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_2"
     },
-    "lpsm_morefood:onion_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_2"
+    "lpsm_lmf:onion_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_2"
     },
-    "lpsm_morefood:onion_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/onion_stage_3"
+    "lpsm_lmf:onion_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/onion_stage_3"
     },
-    "lpsm_morefood:rice_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_0"
+    "lpsm_lmf:rice_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_0"
     },
-    "lpsm_morefood:rice_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_0"
+    "lpsm_lmf:rice_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_0"
     },
-    "lpsm_morefood:rice_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_1"
+    "lpsm_lmf:rice_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_1"
     },
-    "lpsm_morefood:rice_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_1"
+    "lpsm_lmf:rice_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_1"
     },
-    "lpsm_morefood:rice_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_2"
+    "lpsm_lmf:rice_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_2"
     },
-    "lpsm_morefood:rice_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_2"
+    "lpsm_lmf:rice_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_2"
     },
-    "lpsm_morefood:rice_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_2"
+    "lpsm_lmf:rice_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_2"
     },
-    "lpsm_morefood:rice_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/rice_stage_3"
+    "lpsm_lmf:rice_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/rice_stage_3"
     },
-    "lpsm_morefood:coffee_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_0"
+    "lpsm_lmf:coffee_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_0"
     },
-    "lpsm_morefood:coffee_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_0"
+    "lpsm_lmf:coffee_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_0"
     },
-    "lpsm_morefood:coffee_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_1"
+    "lpsm_lmf:coffee_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_1"
     },
-    "lpsm_morefood:coffee_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_1"
+    "lpsm_lmf:coffee_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_1"
     },
-    "lpsm_morefood:coffee_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_2"
+    "lpsm_lmf:coffee_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_2"
     },
-    "lpsm_morefood:coffee_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_2"
+    "lpsm_lmf:coffee_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_2"
     },
-    "lpsm_morefood:coffee_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_2"
+    "lpsm_lmf:coffee_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_2"
     },
-    "lpsm_morefood:coffee_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bush_stage_3"
+    "lpsm_lmf:coffee_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bush_stage_3"
     },
-    "lpsm_morefood:gherkin_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_0"
+    "lpsm_lmf:gherkin_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_0"
     },
-    "lpsm_morefood:gherkin_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_0"
+    "lpsm_lmf:gherkin_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_0"
     },
-    "lpsm_morefood:gherkin_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_1"
+    "lpsm_lmf:gherkin_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_1"
     },
-    "lpsm_morefood:gherkin_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_1"
+    "lpsm_lmf:gherkin_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_1"
     },
-    "lpsm_morefood:gherkin_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_2"
+    "lpsm_lmf:gherkin_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_2"
     },
-    "lpsm_morefood:gherkin_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_2"
+    "lpsm_lmf:gherkin_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_2"
     },
-    "lpsm_morefood:gherkin_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_2"
+    "lpsm_lmf:gherkin_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_2"
     },
-    "lpsm_morefood:gherkin_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bush_stage_3"
+    "lpsm_lmf:gherkin_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bush_stage_3"
     },
-    "lpsm_morefood:grape_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_0"
+    "lpsm_lmf:grape_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_0"
     },
-    "lpsm_morefood:grape_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_0"
+    "lpsm_lmf:grape_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_0"
     },
-    "lpsm_morefood:grape_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_1"
+    "lpsm_lmf:grape_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_1"
     },
-    "lpsm_morefood:grape_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_1"
+    "lpsm_lmf:grape_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_1"
     },
-    "lpsm_morefood:grape_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_2"
+    "lpsm_lmf:grape_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_2"
     },
-    "lpsm_morefood:grape_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_2"
+    "lpsm_lmf:grape_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_2"
     },
-    "lpsm_morefood:grape_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_2"
+    "lpsm_lmf:grape_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_2"
     },
-    "lpsm_morefood:grape_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bush_stage_3"
+    "lpsm_lmf:grape_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bush_stage_3"
     },
-    "lpsm_morefood:pepper_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_0"
+    "lpsm_lmf:pepper_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_0"
     },
-    "lpsm_morefood:pepper_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_0"
+    "lpsm_lmf:pepper_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_0"
     },
-    "lpsm_morefood:pepper_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_1"
+    "lpsm_lmf:pepper_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_1"
     },
-    "lpsm_morefood:pepper_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_1"
+    "lpsm_lmf:pepper_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_1"
     },
-    "lpsm_morefood:pepper_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_2"
+    "lpsm_lmf:pepper_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_2"
     },
-    "lpsm_morefood:pepper_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_2"
+    "lpsm_lmf:pepper_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_2"
     },
-    "lpsm_morefood:pepper_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_2"
+    "lpsm_lmf:pepper_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_2"
     },
-    "lpsm_morefood:pepper_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bush_stage_3"
+    "lpsm_lmf:pepper_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bush_stage_3"
     },
-    "lpsm_morefood:raspberry_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_0"
+    "lpsm_lmf:raspberry_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_0"
     },
-    "lpsm_morefood:raspberry_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_0"
+    "lpsm_lmf:raspberry_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_0"
     },
-    "lpsm_morefood:raspberry_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_1"
+    "lpsm_lmf:raspberry_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_1"
     },
-    "lpsm_morefood:raspberry_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_1"
+    "lpsm_lmf:raspberry_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_1"
     },
-    "lpsm_morefood:raspberry_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_2"
+    "lpsm_lmf:raspberry_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_2"
     },
-    "lpsm_morefood:raspberry_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_2"
+    "lpsm_lmf:raspberry_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_2"
     },
-    "lpsm_morefood:raspberry_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_2"
+    "lpsm_lmf:raspberry_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_2"
     },
-    "lpsm_morefood:raspberry_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bush_stage_3"
+    "lpsm_lmf:raspberry_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bush_stage_3"
     },
-    "lpsm_morefood:strawberry_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_0"
+    "lpsm_lmf:strawberry_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_0"
     },
-    "lpsm_morefood:strawberry_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_0"
+    "lpsm_lmf:strawberry_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_0"
     },
-    "lpsm_morefood:strawberry_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_1"
+    "lpsm_lmf:strawberry_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_1"
     },
-    "lpsm_morefood:strawberry_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_1"
+    "lpsm_lmf:strawberry_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_1"
     },
-    "lpsm_morefood:strawberry_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_2"
+    "lpsm_lmf:strawberry_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_2"
     },
-    "lpsm_morefood:strawberry_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_2"
+    "lpsm_lmf:strawberry_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_2"
     },
-    "lpsm_morefood:strawberry_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_2"
+    "lpsm_lmf:strawberry_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_2"
     },
-    "lpsm_morefood:strawberry_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bush_stage_3"
+    "lpsm_lmf:strawberry_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bush_stage_3"
     },
-    "lpsm_morefood:tea_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_0"
+    "lpsm_lmf:tea_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_0"
     },
-    "lpsm_morefood:tea_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_0"
+    "lpsm_lmf:tea_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_0"
     },
-    "lpsm_morefood:tea_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_1"
+    "lpsm_lmf:tea_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_1"
     },
-    "lpsm_morefood:tea_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_1"
+    "lpsm_lmf:tea_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_1"
     },
-    "lpsm_morefood:tea_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_2"
+    "lpsm_lmf:tea_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_2"
     },
-    "lpsm_morefood:tea_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_2"
+    "lpsm_lmf:tea_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_2"
     },
-    "lpsm_morefood:tea_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_2"
+    "lpsm_lmf:tea_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_2"
     },
-    "lpsm_morefood:tea_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/tea_bush_stage_3"
+    "lpsm_lmf:tea_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/tea_bush_stage_3"
     },
-    "lpsm_morefood:tomato_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_0"
+    "lpsm_lmf:tomato_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_0"
     },
-    "lpsm_morefood:tomato_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_0"
+    "lpsm_lmf:tomato_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_0"
     },
-    "lpsm_morefood:tomato_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_1"
+    "lpsm_lmf:tomato_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_1"
     },
-    "lpsm_morefood:tomato_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_1"
+    "lpsm_lmf:tomato_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_1"
     },
-    "lpsm_morefood:tomato_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_2"
+    "lpsm_lmf:tomato_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_2"
     },
-    "lpsm_morefood:tomato_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_2"
+    "lpsm_lmf:tomato_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_2"
     },
-    "lpsm_morefood:tomato_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_2"
+    "lpsm_lmf:tomato_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_2"
     },
-    "lpsm_morefood:tomato_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bush_stage_3"
+    "lpsm_lmf:tomato_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bush_stage_3"
     },
-    "lpsm_morefood:vanilla_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_0"
+    "lpsm_lmf:vanilla_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_0"
     },
-    "lpsm_morefood:vanilla_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_0"
+    "lpsm_lmf:vanilla_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_0"
     },
-    "lpsm_morefood:vanilla_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_1"
+    "lpsm_lmf:vanilla_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_1"
     },
-    "lpsm_morefood:vanilla_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_1"
+    "lpsm_lmf:vanilla_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_1"
     },
-    "lpsm_morefood:vanilla_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_2"
+    "lpsm_lmf:vanilla_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_2"
     },
-    "lpsm_morefood:vanilla_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_2"
+    "lpsm_lmf:vanilla_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_2"
     },
-    "lpsm_morefood:vanilla_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_2"
+    "lpsm_lmf:vanilla_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_2"
     },
-    "lpsm_morefood:vanilla_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_bush_stage_3"
+    "lpsm_lmf:vanilla_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_bush_stage_3"
     },
-    "lpsm_morefood:chocolate_cake_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/chocolate_cake_bottom"
+    "lpsm_lmf:chocolate_cake_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/chocolate_cake_bottom"
     },
-    "lpsm_morefood:chocolate_cake_inner": {
-      "textures": "textures/lpsm/morefood/blocks/chocolate_cake_inner"
+    "lpsm_lmf:chocolate_cake_inner": {
+      "textures": "textures/lpsm_lmf/blocks/chocolate_cake_inner"
     },
-    "lpsm_morefood:chocolate_cake_side": {
-      "textures": "textures/lpsm/morefood/blocks/chocolate_cake_side"
+    "lpsm_lmf:chocolate_cake_side": {
+      "textures": "textures/lpsm_lmf/blocks/chocolate_cake_side"
     },
-    "lpsm_morefood:chocolate_cake_top": {
-      "textures": "textures/lpsm/morefood/blocks/chocolate_cake_top"
+    "lpsm_lmf:chocolate_cake_top": {
+      "textures": "textures/lpsm_lmf/blocks/chocolate_cake_top"
     },
-    "lpsm_morefood:rainbow_cake_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/rainbow_cake_bottom"
+    "lpsm_lmf:rainbow_cake_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/rainbow_cake_bottom"
     },
-    "lpsm_morefood:rainbow_cake_inner": {
-      "textures": "textures/lpsm/morefood/blocks/rainbow_cake_inner"
+    "lpsm_lmf:rainbow_cake_inner": {
+      "textures": "textures/lpsm_lmf/blocks/rainbow_cake_inner"
     },
-    "lpsm_morefood:rainbow_cake_side": {
-      "textures": "textures/lpsm/morefood/blocks/rainbow_cake_side"
+    "lpsm_lmf:rainbow_cake_side": {
+      "textures": "textures/lpsm_lmf/blocks/rainbow_cake_side"
     },
-    "lpsm_morefood:rainbow_cake_top": {
-      "textures": "textures/lpsm/morefood/blocks/rainbow_cake_top"
+    "lpsm_lmf:rainbow_cake_top": {
+      "textures": "textures/lpsm_lmf/blocks/rainbow_cake_top"
     },
-    "lpsm_morefood:redwhiteblue_cake_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/redwhiteblue_cake_bottom"
+    "lpsm_lmf:redwhiteblue_cake_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/redwhiteblue_cake_bottom"
     },
-    "lpsm_morefood:redwhiteblue_cake_inner": {
-      "textures": "textures/lpsm/morefood/blocks/redwhiteblue_cake_inner"
+    "lpsm_lmf:redwhiteblue_cake_inner": {
+      "textures": "textures/lpsm_lmf/blocks/redwhiteblue_cake_inner"
     },
-    "lpsm_morefood:redwhiteblue_cake_side": {
-      "textures": "textures/lpsm/morefood/blocks/redwhiteblue_cake_side"
+    "lpsm_lmf:redwhiteblue_cake_side": {
+      "textures": "textures/lpsm_lmf/blocks/redwhiteblue_cake_side"
     },
-    "lpsm_morefood:redwhiteblue_cake_top": {
-      "textures": "textures/lpsm/morefood/blocks/redwhiteblue_cake_top"
+    "lpsm_lmf:redwhiteblue_cake_top": {
+      "textures": "textures/lpsm_lmf/blocks/redwhiteblue_cake_top"
     },
-    "lpsm_morefood:large_pumpkin_pail_block": {
-      "textures": "textures/lpsm/morefood/blocks/large_pumpkin_pail_block"
+    "lpsm_lmf:large_pumpkin_pail_block": {
+      "textures": "textures/lpsm_lmf/blocks/large_pumpkin_pail_block"
     },
-    "lpsm_morefood:small_pumpkin_pail_block": {
-      "textures": "textures/lpsm/morefood/blocks/small_pumpkin_pail_block"
+    "lpsm_lmf:small_pumpkin_pail_block": {
+      "textures": "textures/lpsm_lmf/blocks/small_pumpkin_pail_block"
     },
-    "lpsm_morefood:sweet_corn_top_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_0"
+    "lpsm_lmf:sweet_corn_top_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_0"
     },
-    "lpsm_morefood:sweet_corn_top_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_1"
+    "lpsm_lmf:sweet_corn_top_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_1"
     },
-    "lpsm_morefood:sweet_corn_top_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_2"
+    "lpsm_lmf:sweet_corn_top_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_2"
     },
-    "lpsm_morefood:sweet_corn_top_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_3"
+    "lpsm_lmf:sweet_corn_top_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_3"
     },
-    "lpsm_morefood:sweet_corn_top_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_4"
+    "lpsm_lmf:sweet_corn_top_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_4"
     },
-    "lpsm_morefood:sweet_corn_top_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_5"
+    "lpsm_lmf:sweet_corn_top_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_5"
     },
-    "lpsm_morefood:sweet_corn_top_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_6"
+    "lpsm_lmf:sweet_corn_top_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_6"
     },
-    "lpsm_morefood:sweet_corn_top_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_top_stage_7"
+    "lpsm_lmf:sweet_corn_top_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_top_stage_7"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_0"
+    "lpsm_lmf:sweet_corn_bottom_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_0"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_1"
+    "lpsm_lmf:sweet_corn_bottom_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_1"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_2"
+    "lpsm_lmf:sweet_corn_bottom_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_2"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_3"
+    "lpsm_lmf:sweet_corn_bottom_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_3"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_4"
+    "lpsm_lmf:sweet_corn_bottom_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_4"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_5"
+    "lpsm_lmf:sweet_corn_bottom_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_5"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_6"
+    "lpsm_lmf:sweet_corn_bottom_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_6"
     },
-    "lpsm_morefood:sweet_corn_bottom_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bottom_stage_7"
+    "lpsm_lmf:sweet_corn_bottom_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bottom_stage_7"
     },
-    "lpsm_morefood:cherry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/cherry_bushel"
+    "lpsm_lmf:cherry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/cherry_bushel"
     },
-    "lpsm_morefood:buckwheat_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_bushel"
+    "lpsm_lmf:buckwheat_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_bushel"
     },
-    "lpsm_morefood:sweet_potato_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potato_bushel"
+    "lpsm_lmf:sweet_potato_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potato_bushel"
     },
-    "lpsm_morefood:soybean_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bushel"
+    "lpsm_lmf:soybean_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bushel"
     },
-    "lpsm_morefood:barley_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/barley_seed_bushel"
+    "lpsm_lmf:barley_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/barley_seed_bushel"
     },
-    "lpsm_morefood:blueberry_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_seed_bushel"
+    "lpsm_lmf:blueberry_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_seed_bushel"
     },
-    "lpsm_morefood:cabbage_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_seed_bushel"
+    "lpsm_lmf:cabbage_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_seed_bushel"
     },
-    "lpsm_morefood:chocolate_chunk_oatmeal_cookie_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/chocolate_chunk_oatmeal_cookie_bushel"
+    "lpsm_lmf:chocolate_chunk_oatmeal_cookie_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/chocolate_chunk_oatmeal_cookie_bushel"
     },
-    "lpsm_morefood:coffee_bean_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/coffee_bean_bushel"
+    "lpsm_lmf:coffee_bean_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/coffee_bean_bushel"
     },
-    "lpsm_morefood:sweet_corn_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_bushel"
+    "lpsm_lmf:sweet_corn_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_bushel"
     },
-    "lpsm_morefood:corn_starch_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/corn_starch_bushel"
+    "lpsm_lmf:corn_starch_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/corn_starch_bushel"
     },
-    "lpsm_morefood:eggplant_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_seed_bushel"
+    "lpsm_lmf:eggplant_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_seed_bushel"
     },
-    "lpsm_morefood:flour_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/flour_bushel"
+    "lpsm_lmf:flour_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/flour_bushel"
     },
-    "lpsm_morefood:gherkin_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_seed_bushel"
+    "lpsm_lmf:gherkin_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_seed_bushel"
     },
-    "lpsm_morefood:grape_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/grape_seed_bushel"
+    "lpsm_lmf:grape_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/grape_seed_bushel"
     },
-    "lpsm_morefood:hops_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/hops_seed_bushel"
+    "lpsm_lmf:hops_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/hops_seed_bushel"
     },
-    "lpsm_morefood:lettuce_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_seed_bushel"
+    "lpsm_lmf:lettuce_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_seed_bushel"
     },
-    "lpsm_morefood:nether_cookie_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/nether_cookie_bushel"
+    "lpsm_lmf:nether_cookie_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/nether_cookie_bushel"
     },
-    "lpsm_morefood:oat_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/oat_seed_bushel"
+    "lpsm_lmf:oat_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/oat_seed_bushel"
     },
-    "lpsm_morefood:oatmeal_cookie_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/oatmeal_cookie_bushel"
+    "lpsm_lmf:oatmeal_cookie_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/oatmeal_cookie_bushel"
     },
-    "lpsm_morefood:onion_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/onion_seed_bushel"
+    "lpsm_lmf:onion_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/onion_seed_bushel"
     },
-    "lpsm_morefood:peanut_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_seed_bushel"
+    "lpsm_lmf:peanut_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_seed_bushel"
     },
-    "lpsm_morefood:pepper_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_seed_bushel"
+    "lpsm_lmf:pepper_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_seed_bushel"
     },
-    "lpsm_morefood:raspberry_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_seed_bushel"
+    "lpsm_lmf:raspberry_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_seed_bushel"
     },
-    "lpsm_morefood:rice_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/rice_seed_bushel"
+    "lpsm_lmf:rice_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/rice_seed_bushel"
     },
-    "lpsm_morefood:spinach_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_seed_bushel"
+    "lpsm_lmf:spinach_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_seed_bushel"
     },
-    "lpsm_morefood:strawberry_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_seed_bushel"
+    "lpsm_lmf:strawberry_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_seed_bushel"
     },
-    "lpsm_morefood:sugar_cookie_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/sugar_cookie_bushel"
+    "lpsm_lmf:sugar_cookie_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/sugar_cookie_bushel"
     },
-    "lpsm_morefood:tea_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/tea_seed_bushel"
+    "lpsm_lmf:tea_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/tea_seed_bushel"
     },
-    "lpsm_morefood:tomato_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_seed_bushel"
+    "lpsm_lmf:tomato_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_seed_bushel"
     },
-    "lpsm_morefood:vanilla_seed_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_seed_bushel"
+    "lpsm_lmf:vanilla_seed_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_seed_bushel"
     },
-    "lpsm_morefood:yeast_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/yeast_bushel"
+    "lpsm_lmf:yeast_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/yeast_bushel"
     },
-    "lpsm_morefood:banana_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/banana_bushel"
+    "lpsm_lmf:banana_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/banana_bushel"
     },
-    "lpsm_morefood:coconut_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/coconut_bushel"
+    "lpsm_lmf:coconut_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/coconut_bushel"
     },
-    "lpsm_morefood:sweet_corn_cob_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_corn_cob_bushel"
+    "lpsm_lmf:sweet_corn_cob_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_corn_cob_bushel"
     },
-    "lpsm_morefood:gherkin_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/gherkin_bushel"
+    "lpsm_lmf:gherkin_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/gherkin_bushel"
     },
-    "lpsm_morefood:grape_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/grape_bushel"
+    "lpsm_lmf:grape_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/grape_bushel"
     },
-    "lpsm_morefood:hops_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/hops_bushel"
+    "lpsm_lmf:hops_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/hops_bushel"
     },
-    "lpsm_morefood:lemon_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/lemon_bushel"
+    "lpsm_lmf:lemon_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/lemon_bushel"
     },
-    "lpsm_morefood:lettuce_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/lettuce_bushel"
+    "lpsm_lmf:lettuce_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/lettuce_bushel"
     },
-    "lpsm_morefood:olive_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/olive_bushel"
+    "lpsm_lmf:olive_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/olive_bushel"
     },
-    "lpsm_morefood:onion_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/onion_bushel"
+    "lpsm_lmf:onion_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/onion_bushel"
     },
-    "lpsm_morefood:orange_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/orange_bushel"
+    "lpsm_lmf:orange_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/orange_bushel"
     },
-    "lpsm_morefood:pepper_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/pepper_bushel"
+    "lpsm_lmf:pepper_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/pepper_bushel"
     },
-    "lpsm_morefood:plum_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/plum_bushel"
+    "lpsm_lmf:plum_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/plum_bushel"
     },
-    "lpsm_morefood:raspberry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/raspberry_bushel"
+    "lpsm_lmf:raspberry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/raspberry_bushel"
     },
-    "lpsm_morefood:rice_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/rice_bushel"
+    "lpsm_lmf:rice_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/rice_bushel"
     },
-    "lpsm_morefood:strawberry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/strawberry_bushel"
+    "lpsm_lmf:strawberry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/strawberry_bushel"
     },
-    "lpsm_morefood:tea_leaf_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/tea_leaf_bushel"
+    "lpsm_lmf:tea_leaf_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/tea_leaf_bushel"
     },
-    "lpsm_morefood:tomato_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/tomato_bushel"
+    "lpsm_lmf:tomato_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/tomato_bushel"
     },
-    "lpsm_morefood:vanilla_pod_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/vanilla_pod_bushel"
+    "lpsm_lmf:vanilla_pod_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/vanilla_pod_bushel"
     },
-    "lpsm_morefood:almond_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/almond_bushel"
+    "lpsm_lmf:almond_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/almond_bushel"
     },
-    "lpsm_morefood:avocado_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/avocado_bushel"
+    "lpsm_lmf:avocado_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/avocado_bushel"
     },
-    "lpsm_morefood:bean_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bushel"
+    "lpsm_lmf:bean_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bushel"
     },
-    "lpsm_morefood:cabbage_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_bushel"
+    "lpsm_lmf:cabbage_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_bushel"
     },
-    "lpsm_morefood:cranberry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bushel"
+    "lpsm_lmf:cranberry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bushel"
     },
-    "lpsm_morefood:eggplant_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bushel"
+    "lpsm_lmf:eggplant_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bushel"
     },
-    "lpsm_morefood:garlic_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_bushel"
+    "lpsm_lmf:garlic_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_bushel"
     },
-    "lpsm_morefood:oat_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/oat_bushel"
+    "lpsm_lmf:oat_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/oat_bushel"
     },
-    "lpsm_morefood:peanut_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_bushel"
+    "lpsm_lmf:peanut_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_bushel"
     },
-    "lpsm_morefood:poisonous_sweet_potato_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/poisonous_sweet_potato_bushel"
+    "lpsm_lmf:poisonous_sweet_potato_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/poisonous_sweet_potato_bushel"
     },
-    "lpsm_morefood:poison_berry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bushel"
+    "lpsm_lmf:poison_berry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bushel"
     },
-    "lpsm_morefood:spinach_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_bushel"
+    "lpsm_lmf:spinach_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_bushel"
     },
-    "lpsm_morefood:blueberry_bushel": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bushel"
+    "lpsm_lmf:blueberry_bushel": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bushel"
     },
-    "lpsm_morefood:tropical_fish_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/tropical_fish_bushel"]
+    "lpsm_lmf:tropical_fish_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/tropical_fish_bushel"]
     },
-    "lpsm_morefood:apple_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/apple_bushel"]
+    "lpsm_lmf:apple_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/apple_bushel"]
     },
-    "lpsm_morefood:beetroot_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/beetroot_bushel"]
+    "lpsm_lmf:beetroot_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/beetroot_bushel"]
     },
-    "lpsm_morefood:bread_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/bread_bushel"]
+    "lpsm_lmf:bread_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/bread_bushel"]
     },
-    "lpsm_morefood:carrot_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/carrot_bushel"]
+    "lpsm_lmf:carrot_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/carrot_bushel"]
     },
-    "lpsm_morefood:chicken_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/chicken_bushel"]
+    "lpsm_lmf:chicken_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/chicken_bushel"]
     },
-    "lpsm_morefood:chorus_fruit_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/chorus_fruit_bushel"]
+    "lpsm_lmf:chorus_fruit_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/chorus_fruit_bushel"]
     },
-    "lpsm_morefood:cod_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cod_bushel"]
+    "lpsm_lmf:cod_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cod_bushel"]
     },
-    "lpsm_morefood:cooked_chicken_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_chicken_bushel"]
+    "lpsm_lmf:cooked_chicken_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_chicken_bushel"]
     },
-    "lpsm_morefood:cooked_cod_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_cod_bushel"]
+    "lpsm_lmf:cooked_cod_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_cod_bushel"]
     },
-    "lpsm_morefood:cooked_mutton_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_mutton_bushel"]
+    "lpsm_lmf:cooked_mutton_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_mutton_bushel"]
     },
-    "lpsm_morefood:cooked_porkchop_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_porkchop_bushel"]
+    "lpsm_lmf:cooked_porkchop_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_porkchop_bushel"]
     },
-    "lpsm_morefood:cooked_rabbit_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_rabbit_bushel"]
+    "lpsm_lmf:cooked_rabbit_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_rabbit_bushel"]
     },
-    "lpsm_morefood:cooked_salmon_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cooked_salmon_bushel"]
+    "lpsm_lmf:cooked_salmon_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cooked_salmon_bushel"]
     },
-    "lpsm_morefood:cookie_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/cookie_bushel"]
+    "lpsm_lmf:cookie_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/cookie_bushel"]
     },
-    "lpsm_morefood:dried_kelp_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/dried_kelp_bushel"]
+    "lpsm_lmf:dried_kelp_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/dried_kelp_bushel"]
     },
-    "lpsm_morefood:enchanted_golden_apple_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/enchanted_golden_apple_bushel"]
+    "lpsm_lmf:enchanted_golden_apple_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/enchanted_golden_apple_bushel"]
     },
-    "lpsm_morefood:glow_berries_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/glow_berries_bushel"]
+    "lpsm_lmf:glow_berries_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/glow_berries_bushel"]
     },
-    "lpsm_morefood:golden_apple_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/golden_apple_bushel"]
+    "lpsm_lmf:golden_apple_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/golden_apple_bushel"]
     },
-    "lpsm_morefood:melon_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/melon_bushel"]
+    "lpsm_lmf:melon_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/melon_bushel"]
     },
-    "lpsm_morefood:mutton_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/mutton_bushel"]
+    "lpsm_lmf:mutton_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/mutton_bushel"]
     },
-    "lpsm_morefood:poisonous_potato_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/poisonous_potato_bushel"]
+    "lpsm_lmf:poisonous_potato_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/poisonous_potato_bushel"]
     },
-    "lpsm_morefood:porkchop_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/porkchop_bushel"]
+    "lpsm_lmf:porkchop_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/porkchop_bushel"]
     },
-    "lpsm_morefood:potato_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/potato_bushel"]
+    "lpsm_lmf:potato_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/potato_bushel"]
     },
-    "lpsm_morefood:pufferfish_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/pufferfish_bushel"]
+    "lpsm_lmf:pufferfish_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/pufferfish_bushel"]
     },
-    "lpsm_morefood:rabbit_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/rabbit_bushel"]
+    "lpsm_lmf:rabbit_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/rabbit_bushel"]
     },
-    "lpsm_morefood:rotten_flesh_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/rotten_flesh_bushel"]
+    "lpsm_lmf:rotten_flesh_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/rotten_flesh_bushel"]
     },
-    "lpsm_morefood:salmon_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/salmon_bushel"]
+    "lpsm_lmf:salmon_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/salmon_bushel"]
     },
-    "lpsm_morefood:spider_eye_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/spider_eye_bushel"]
+    "lpsm_lmf:spider_eye_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/spider_eye_bushel"]
     },
-    "lpsm_morefood:sweet_berries_bushel": {
-      "textures": ["textures/lpsm/morefood/blocks/sweet_berries_bushel"]
+    "lpsm_lmf:sweet_berries_bushel": {
+      "textures": ["textures/lpsm_lmf/blocks/sweet_berries_bushel"]
     },
-    "lpsm_morefood:sack_side": {
-      "textures": "textures/lpsm/morefood/blocks/sack_side"
+    "lpsm_lmf:sack_side": {
+      "textures": "textures/lpsm_lmf/blocks/sack_side"
     },
-    "lpsm_morefood:sack_top": {
-      "textures": "textures/lpsm/morefood/blocks/sack_top"
+    "lpsm_lmf:sack_top": {
+      "textures": "textures/lpsm_lmf/blocks/sack_top"
     },
-    "lpsm_morefood:sack_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/sack_bottom"
+    "lpsm_lmf:sack_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/sack_bottom"
     },
-    "lpsm_morefood:pound_cake_bottom": {
-      "textures": "textures/lpsm/morefood/blocks/pound_cake_bottom"
+    "lpsm_lmf:pound_cake_bottom": {
+      "textures": "textures/lpsm_lmf/blocks/pound_cake_bottom"
     },
-    "lpsm_morefood:pound_cake_inner": {
-      "textures": "textures/lpsm/morefood/blocks/pound_cake_inner"
+    "lpsm_lmf:pound_cake_inner": {
+      "textures": "textures/lpsm_lmf/blocks/pound_cake_inner"
     },
-    "lpsm_morefood:pound_cake_side": {
-      "textures": "textures/lpsm/morefood/blocks/pound_cake_side"
+    "lpsm_lmf:pound_cake_side": {
+      "textures": "textures/lpsm_lmf/blocks/pound_cake_side"
     },
-    "lpsm_morefood:pound_cake_top": {
-      "textures": "textures/lpsm/morefood/blocks/pound_cake_top"
+    "lpsm_lmf:pound_cake_top": {
+      "textures": "textures/lpsm_lmf/blocks/pound_cake_top"
     },
-    "lpsm_morefood:wooden_spile_level5": {
-      "textures": "textures/lpsm/morefood/blocks/wooden_spile_full"
+    "lpsm_lmf:wooden_spile_level5": {
+      "textures": "textures/lpsm_lmf/blocks/wooden_spile_full"
     },
-    "lpsm_morefood:cauldron_sap": {
-      "textures": "textures/lpsm/morefood/blocks/cauldron_sap"
+    "lpsm_lmf:cauldron_sap": {
+      "textures": "textures/lpsm_lmf/blocks/cauldron_sap"
     },
-    "lpsm_morefood:avocado_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/avocado_sapling"
+    "lpsm_lmf:avocado_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/avocado_sapling"
     },
-    "lpsm_morefood:bean_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_0"
+    "lpsm_lmf:bean_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_0"
     },
-    "lpsm_morefood:bean_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_0"
+    "lpsm_lmf:bean_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_0"
     },
-    "lpsm_morefood:bean_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_1"
+    "lpsm_lmf:bean_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_1"
     },
-    "lpsm_morefood:bean_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_1"
+    "lpsm_lmf:bean_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_1"
     },
-    "lpsm_morefood:bean_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_2"
+    "lpsm_lmf:bean_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_2"
     },
-    "lpsm_morefood:bean_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_2"
+    "lpsm_lmf:bean_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_2"
     },
-    "lpsm_morefood:bean_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_2"
+    "lpsm_lmf:bean_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_2"
     },
-    "lpsm_morefood:bean_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/bean_bush_stage_3"
+    "lpsm_lmf:bean_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/bean_bush_stage_3"
     },
-    "lpsm_morefood:cranberry_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_0"
+    "lpsm_lmf:cranberry_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_0"
     },
-    "lpsm_morefood:cranberry_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_0"
+    "lpsm_lmf:cranberry_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_0"
     },
-    "lpsm_morefood:cranberry_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_1"
+    "lpsm_lmf:cranberry_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_1"
     },
-    "lpsm_morefood:cranberry_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_1"
+    "lpsm_lmf:cranberry_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_1"
     },
-    "lpsm_morefood:cranberry_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_2"
+    "lpsm_lmf:cranberry_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_2"
     },
-    "lpsm_morefood:cranberry_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_2"
+    "lpsm_lmf:cranberry_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_2"
     },
-    "lpsm_morefood:cranberry_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_2"
+    "lpsm_lmf:cranberry_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_2"
     },
-    "lpsm_morefood:cranberry_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/cranberry_bush_stage_3"
+    "lpsm_lmf:cranberry_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/cranberry_bush_stage_3"
     },
-    "lpsm_morefood:peppermint_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_0"
+    "lpsm_lmf:peppermint_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_0"
     },
-    "lpsm_morefood:peppermint_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_0"
+    "lpsm_lmf:peppermint_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_0"
     },
-    "lpsm_morefood:peppermint_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_1"
+    "lpsm_lmf:peppermint_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_1"
     },
-    "lpsm_morefood:peppermint_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_1"
+    "lpsm_lmf:peppermint_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_1"
     },
-    "lpsm_morefood:peppermint_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_2"
+    "lpsm_lmf:peppermint_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_2"
     },
-    "lpsm_morefood:peppermint_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_2"
+    "lpsm_lmf:peppermint_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_2"
     },
-    "lpsm_morefood:peppermint_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_2"
+    "lpsm_lmf:peppermint_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_2"
     },
-    "lpsm_morefood:peppermint_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/peppermint_bush_stage_3"
+    "lpsm_lmf:peppermint_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/peppermint_bush_stage_3"
     },
-    "lpsm_morefood:garlic_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_0"
+    "lpsm_lmf:garlic_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_0"
     },
-    "lpsm_morefood:garlic_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_0"
+    "lpsm_lmf:garlic_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_0"
     },
-    "lpsm_morefood:garlic_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_1"
+    "lpsm_lmf:garlic_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_1"
     },
-    "lpsm_morefood:garlic_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_1"
+    "lpsm_lmf:garlic_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_1"
     },
-    "lpsm_morefood:garlic_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_2"
+    "lpsm_lmf:garlic_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_2"
     },
-    "lpsm_morefood:garlic_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_2"
+    "lpsm_lmf:garlic_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_2"
     },
-    "lpsm_morefood:garlic_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_2"
+    "lpsm_lmf:garlic_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_2"
     },
-    "lpsm_morefood:garlic_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/garlic_stage_3"
+    "lpsm_lmf:garlic_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/garlic_stage_3"
     },
-    "lpsm_morefood:buckwheat_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_0"
+    "lpsm_lmf:buckwheat_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_0"
     },
-    "lpsm_morefood:buckwheat_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_1"
+    "lpsm_lmf:buckwheat_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_1"
     },
-    "lpsm_morefood:buckwheat_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_2"
+    "lpsm_lmf:buckwheat_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_2"
     },
-    "lpsm_morefood:buckwheat_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_3"
+    "lpsm_lmf:buckwheat_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_3"
     },
-    "lpsm_morefood:buckwheat_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_4"
+    "lpsm_lmf:buckwheat_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_4"
     },
-    "lpsm_morefood:buckwheat_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_5"
+    "lpsm_lmf:buckwheat_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_5"
     },
-    "lpsm_morefood:buckwheat_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_6"
+    "lpsm_lmf:buckwheat_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_6"
     },
-    "lpsm_morefood:buckwheat_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/buckwheat_stage_7"
+    "lpsm_lmf:buckwheat_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/buckwheat_stage_7"
     },
-    "lpsm_morefood:cabbage_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_0"
+    "lpsm_lmf:cabbage_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_0"
     },
-    "lpsm_morefood:cabbage_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_0"
+    "lpsm_lmf:cabbage_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_0"
     },
-    "lpsm_morefood:cabbage_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_1"
+    "lpsm_lmf:cabbage_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_1"
     },
-    "lpsm_morefood:cabbage_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_1"
+    "lpsm_lmf:cabbage_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_1"
     },
-    "lpsm_morefood:cabbage_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_2"
+    "lpsm_lmf:cabbage_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_2"
     },
-    "lpsm_morefood:cabbage_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_2"
+    "lpsm_lmf:cabbage_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_2"
     },
-    "lpsm_morefood:cabbage_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_2"
+    "lpsm_lmf:cabbage_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_2"
     },
-    "lpsm_morefood:cabbage_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/cabbage_stage_3"
+    "lpsm_lmf:cabbage_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/cabbage_stage_3"
     },
-    "lpsm_morefood:eggplant_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_0"
+    "lpsm_lmf:eggplant_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_0"
     },
-    "lpsm_morefood:eggplant_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_0"
+    "lpsm_lmf:eggplant_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_0"
     },
-    "lpsm_morefood:eggplant_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_1"
+    "lpsm_lmf:eggplant_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_1"
     },
-    "lpsm_morefood:eggplant_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_1"
+    "lpsm_lmf:eggplant_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_1"
     },
-    "lpsm_morefood:eggplant_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_2"
+    "lpsm_lmf:eggplant_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_2"
     },
-    "lpsm_morefood:eggplant_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_2"
+    "lpsm_lmf:eggplant_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_2"
     },
-    "lpsm_morefood:eggplant_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_2"
+    "lpsm_lmf:eggplant_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_2"
     },
-    "lpsm_morefood:eggplant_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/eggplant_bush_stage_3"
+    "lpsm_lmf:eggplant_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/eggplant_bush_stage_3"
     },
-    "lpsm_morefood:oat_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_0"
+    "lpsm_lmf:oat_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_0"
     },
-    "lpsm_morefood:oat_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_1"
+    "lpsm_lmf:oat_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_1"
     },
-    "lpsm_morefood:oat_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_2"
+    "lpsm_lmf:oat_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_2"
     },
-    "lpsm_morefood:oat_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_3"
+    "lpsm_lmf:oat_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_3"
     },
-    "lpsm_morefood:oat_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_4"
+    "lpsm_lmf:oat_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_4"
     },
-    "lpsm_morefood:oat_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_5"
+    "lpsm_lmf:oat_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_5"
     },
-    "lpsm_morefood:oat_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_6"
+    "lpsm_lmf:oat_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_6"
     },
-    "lpsm_morefood:oat_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/oat_stage_7"
+    "lpsm_lmf:oat_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/oat_stage_7"
     },
-    "lpsm_morefood:peanut_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_0"
+    "lpsm_lmf:peanut_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_0"
     },
-    "lpsm_morefood:peanut_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_0"
+    "lpsm_lmf:peanut_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_0"
     },
-    "lpsm_morefood:peanut_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_1"
+    "lpsm_lmf:peanut_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_1"
     },
-    "lpsm_morefood:peanut_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_1"
+    "lpsm_lmf:peanut_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_1"
     },
-    "lpsm_morefood:peanut_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_2"
+    "lpsm_lmf:peanut_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_2"
     },
-    "lpsm_morefood:peanut_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_2"
+    "lpsm_lmf:peanut_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_2"
     },
-    "lpsm_morefood:peanut_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_2"
+    "lpsm_lmf:peanut_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_2"
     },
-    "lpsm_morefood:peanut_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/peanut_stage_3"
+    "lpsm_lmf:peanut_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/peanut_stage_3"
     },
-    "lpsm_morefood:soybean_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_0"
+    "lpsm_lmf:soybean_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_0"
     },
-    "lpsm_morefood:soybean_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_0"
+    "lpsm_lmf:soybean_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_0"
     },
-    "lpsm_morefood:soybean_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_1"
+    "lpsm_lmf:soybean_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_1"
     },
-    "lpsm_morefood:soybean_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_1"
+    "lpsm_lmf:soybean_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_1"
     },
-    "lpsm_morefood:soybean_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_2"
+    "lpsm_lmf:soybean_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_2"
     },
-    "lpsm_morefood:soybean_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_2"
+    "lpsm_lmf:soybean_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_2"
     },
-    "lpsm_morefood:soybean_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_2"
+    "lpsm_lmf:soybean_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_2"
     },
-    "lpsm_morefood:soybean_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/soybean_bush_stage_3"
+    "lpsm_lmf:soybean_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/soybean_bush_stage_3"
     },
-    "lpsm_morefood:spinach_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_0"
+    "lpsm_lmf:spinach_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_0"
     },
-    "lpsm_morefood:spinach_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_0"
+    "lpsm_lmf:spinach_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_0"
     },
-    "lpsm_morefood:spinach_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_1"
+    "lpsm_lmf:spinach_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_1"
     },
-    "lpsm_morefood:spinach_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_1"
+    "lpsm_lmf:spinach_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_1"
     },
-    "lpsm_morefood:spinach_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_2"
+    "lpsm_lmf:spinach_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_2"
     },
-    "lpsm_morefood:spinach_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_2"
+    "lpsm_lmf:spinach_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_2"
     },
-    "lpsm_morefood:spinach_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_2"
+    "lpsm_lmf:spinach_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_2"
     },
-    "lpsm_morefood:spinach_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/spinach_stage_3"
+    "lpsm_lmf:spinach_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/spinach_stage_3"
     },
-    "lpsm_morefood:blueberry_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_0"
+    "lpsm_lmf:blueberry_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_0"
     },
-    "lpsm_morefood:blueberry_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_0"
+    "lpsm_lmf:blueberry_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_0"
     },
-    "lpsm_morefood:blueberry_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_1"
+    "lpsm_lmf:blueberry_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_1"
     },
-    "lpsm_morefood:blueberry_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_1"
+    "lpsm_lmf:blueberry_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_1"
     },
-    "lpsm_morefood:blueberry_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_2"
+    "lpsm_lmf:blueberry_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_2"
     },
-    "lpsm_morefood:blueberry_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_2"
+    "lpsm_lmf:blueberry_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_2"
     },
-    "lpsm_morefood:blueberry_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_2"
+    "lpsm_lmf:blueberry_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_2"
     },
-    "lpsm_morefood:blueberry_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/blueberry_bush_stage_3"
+    "lpsm_lmf:blueberry_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/blueberry_bush_stage_3"
     },
-    "lpsm_morefood:poison_berry_bush_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_0"
+    "lpsm_lmf:poison_berry_bush_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_0"
     },
-    "lpsm_morefood:poison_berry_bush_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_0"
+    "lpsm_lmf:poison_berry_bush_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_0"
     },
-    "lpsm_morefood:poison_berry_bush_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_1"
+    "lpsm_lmf:poison_berry_bush_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_1"
     },
-    "lpsm_morefood:poison_berry_bush_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_1"
+    "lpsm_lmf:poison_berry_bush_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_1"
     },
-    "lpsm_morefood:poison_berry_bush_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_2"
+    "lpsm_lmf:poison_berry_bush_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_2"
     },
-    "lpsm_morefood:poison_berry_bush_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_2"
+    "lpsm_lmf:poison_berry_bush_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_2"
     },
-    "lpsm_morefood:poison_berry_bush_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_2"
+    "lpsm_lmf:poison_berry_bush_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_2"
     },
-    "lpsm_morefood:poison_berry_bush_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/poison_berry_bush_stage_3"
+    "lpsm_lmf:poison_berry_bush_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/poison_berry_bush_stage_3"
     },
-    "lpsm_morefood:sweet_potatoes_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_0"
+    "lpsm_lmf:sweet_potatoes_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_0"
     },
-    "lpsm_morefood:sweet_potatoes_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_0"
+    "lpsm_lmf:sweet_potatoes_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_0"
     },
-    "lpsm_morefood:sweet_potatoes_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_1"
+    "lpsm_lmf:sweet_potatoes_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_1"
     },
-    "lpsm_morefood:sweet_potatoes_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_1"
+    "lpsm_lmf:sweet_potatoes_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_1"
     },
-    "lpsm_morefood:sweet_potatoes_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_2"
+    "lpsm_lmf:sweet_potatoes_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_2"
     },
-    "lpsm_morefood:sweet_potatoes_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_2"
+    "lpsm_lmf:sweet_potatoes_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_2"
     },
-    "lpsm_morefood:sweet_potatoes_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_2"
+    "lpsm_lmf:sweet_potatoes_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_2"
     },
-    "lpsm_morefood:sweet_potatoes_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/sweet_potatoes_stage_3"
+    "lpsm_lmf:sweet_potatoes_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/sweet_potatoes_stage_3"
     },
-    "lpsm_morefood:hanging_cherry_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_0"
+    "lpsm_lmf:hanging_cherry_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_0"
     },
-    "lpsm_morefood:hanging_cherry_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_0"
+    "lpsm_lmf:hanging_cherry_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_0"
     },
-    "lpsm_morefood:hanging_cherry_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_1"
+    "lpsm_lmf:hanging_cherry_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_1"
     },
-    "lpsm_morefood:hanging_cherry_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_1"
+    "lpsm_lmf:hanging_cherry_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_1"
     },
-    "lpsm_morefood:hanging_cherry_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_2"
+    "lpsm_lmf:hanging_cherry_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_2"
     },
-    "lpsm_morefood:hanging_cherry_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_2"
+    "lpsm_lmf:hanging_cherry_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_2"
     },
-    "lpsm_morefood:hanging_cherry_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_2"
+    "lpsm_lmf:hanging_cherry_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_2"
     },
-    "lpsm_morefood:hanging_cherry_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_cherry_stage_3"
+    "lpsm_lmf:hanging_cherry_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_cherry_stage_3"
     },
-    "lpsm_morefood:hanging_avocado_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_0"
+    "lpsm_lmf:hanging_avocado_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_0"
     },
-    "lpsm_morefood:hanging_avocado_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_0"
+    "lpsm_lmf:hanging_avocado_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_0"
     },
-    "lpsm_morefood:hanging_avocado_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_1"
+    "lpsm_lmf:hanging_avocado_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_1"
     },
-    "lpsm_morefood:hanging_avocado_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_1"
+    "lpsm_lmf:hanging_avocado_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_1"
     },
-    "lpsm_morefood:hanging_avocado_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_2"
+    "lpsm_lmf:hanging_avocado_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_2"
     },
-    "lpsm_morefood:hanging_avocado_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_2"
+    "lpsm_lmf:hanging_avocado_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_2"
     },
-    "lpsm_morefood:hanging_avocado_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_2"
+    "lpsm_lmf:hanging_avocado_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_2"
     },
-    "lpsm_morefood:hanging_avocado_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_avocado_stage_3"
+    "lpsm_lmf:hanging_avocado_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_avocado_stage_3"
     },
-    "lpsm_morefood:hanging_almond_stage_0": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_0"
+    "lpsm_lmf:hanging_almond_stage_0": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_0"
     },
-    "lpsm_morefood:hanging_almond_stage_1": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_0"
+    "lpsm_lmf:hanging_almond_stage_1": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_0"
     },
-    "lpsm_morefood:hanging_almond_stage_2": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_1"
+    "lpsm_lmf:hanging_almond_stage_2": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_1"
     },
-    "lpsm_morefood:hanging_almond_stage_3": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_1"
+    "lpsm_lmf:hanging_almond_stage_3": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_1"
     },
-    "lpsm_morefood:hanging_almond_stage_4": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_2"
+    "lpsm_lmf:hanging_almond_stage_4": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_2"
     },
-    "lpsm_morefood:hanging_almond_stage_5": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_2"
+    "lpsm_lmf:hanging_almond_stage_5": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_2"
     },
-    "lpsm_morefood:hanging_almond_stage_6": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_2"
+    "lpsm_lmf:hanging_almond_stage_6": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_2"
     },
-    "lpsm_morefood:hanging_almond_stage_7": {
-      "textures": "textures/lpsm/morefood/blocks/hanging_almond_stage_3"
+    "lpsm_lmf:hanging_almond_stage_7": {
+      "textures": "textures/lpsm_lmf/blocks/hanging_almond_stage_3"
     },
-    "lpsm_morefood:spearmint": {
-      "textures": "textures/lpsm/morefood/blocks/spearmint"
+    "lpsm_lmf:spearmint": {
+      "textures": "textures/lpsm_lmf/blocks/spearmint"
     },
-    "lpsm_morefood:water_mint": {
-      "textures": "textures/lpsm/morefood/blocks/water_mint"
+    "lpsm_lmf:water_mint": {
+      "textures": "textures/lpsm_lmf/blocks/water_mint"
     },
-    "lpsm_morefood:almond_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/almond_sapling"
+    "lpsm_lmf:almond_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/almond_sapling"
     },
-    "lpsm_morefood:plum_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/plum_sapling"
+    "lpsm_lmf:plum_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/plum_sapling"
     },
-    "lpsm_morefood:orange_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/orange_sapling"
+    "lpsm_lmf:orange_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/orange_sapling"
     },
-    "lpsm_morefood:palm_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/palm_sapling"
+    "lpsm_lmf:palm_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/palm_sapling"
     },
-    "lpsm_morefood:olive_sapling": {
-      "textures": "textures/lpsm/morefood/blocks/olive_sapling"
+    "lpsm_lmf:olive_sapling": {
+      "textures": "textures/lpsm_lmf/blocks/olive_sapling"
     }
   }
 }

@@ -1,0 +1,60 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:pitta_bread"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#P", "XY", "ZA"],
+    "key": {
+      "#": {
+        "item": "lpsm_lmf:flour"
+      },
+      "P": {
+        "item": "lpsm_lmf:oil"
+      },
+      "X": {
+        "item": "lpsm_lmf:yeast"
+      },
+      "Y": {
+        "item": "minecraft:sugar"
+      },
+      "Z": {
+        "item": "minecraft:potion",
+        "data": 0
+      },
+      "A": {
+        "item": "lpsm_lmf:salt"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:pitta_bread"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "lpsm_lmf:flour"
+      },
+      {
+        "item": "lpsm_lmf:oil"
+      },
+      {
+        "item": "lpsm_lmf:yeast"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "minecraft:potion",
+        "data": 0
+      },
+      {
+        "item": "lpsm_lmf:salt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:chicken_fajita"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["C#R", "POW"],
+    "key": {
+      "C": {
+        "item": "minecraft:cooked_chicken"
+      },
+      "#": {
+        "item": "lpsm_lmf:tortilla"
+      },
+      "R": {
+        "item": "lpsm_lmf:rice"
+      },
+      "P": {
+        "item": "lpsm_lmf:pepper"
+      },
+      "O": {
+        "item": "lpsm_lmf:onion"
+      },
+      "W": {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    },
+    "result": {
+      "item": "lpsm_lmf:chicken_fajita"
+    },
+    "unlock": [
+      {
+        "item": "minecraft:cooked_chicken"
+      },
+      {
+        "item": "lpsm_lmf:tortilla"
+      },
+      {
+        "item": "lpsm_lmf:rice"
+      },
+      {
+        "item": "lpsm_lmf:pepper"
+      },
+      {
+        "item": "lpsm_lmf:onion"
+      },
+      {
+        "item": "lpsm_lmf:cheese_wedge"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_lmf:rainbow_cake"
+    },
+    "tags": ["crafting_table"],
+    "group": "lpsm_lmf:cake",
+    "pattern": ["PYF", "SX#", "ABC"],
+    "key": {
+      "#": {
+        "item": "minecraft:green_dye"
+      },
+      "A": {
+        "item": "minecraft:red_dye"
+      },
+      "B": {
+        "item": "minecraft:blue_dye"
+      },
+      "C": {
+        "item": "minecraft:yellow_dye"
+      },
+      "P": {
+        "item": "minecraft:milk_bucket"
+      },
+      "X": {
+        "item": "minecraft:egg"
+      },
+      "Y": {
+        "item": "lpsm_lmf:icing"
+      },
+      "S": {
+        "item": "minecraft:sugar"
+      },
+      "F": {
+        "item": "lpsm_lmf:flour"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_lmf:rainbow_cake"
+      },
+      {
+        "item": "minecraft:bucket"
+      }
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:green_dye"
+      },
+      {
+        "item": "minecraft:red_dye"
+      },
+      {
+        "item": "minecraft:blue_dye"
+      },
+      {
+        "item": "minecraft:yellow_dye"
+      },
+      {
+        "item": "minecraft:milk_bucket"
+      },
+      {
+        "item": "minecraft:egg"
+      },
+      {
+        "item": "lpsm_lmf:icing"
+      },
+      {
+        "item": "minecraft:sugar"
+      },
+      {
+        "item": "lpsm_lmf:flour"
+      }
+    ]
+  }
+}
